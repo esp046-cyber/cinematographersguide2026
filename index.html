@@ -1,0 +1,2208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematographer Guide 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #e0e0e0;
+            padding: 1%;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: linear-gradient(90deg, #c79854 0%, #8b6f47 100%);
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 15px rgba(199, 152, 84, 0.3);
+        }
+        
+        h1 {
+            font-size: 1.3em;
+            color: #0a0a0a;
+            text-align: center;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 12px;
+            overflow-x: auto;
+            padding: 4px 0;
+        }
+        
+        .tab-btn {
+            flex: 1;
+            padding: 10px 8px;
+            background: #16213e;
+            border: 2px solid #c79854;
+            color: #c79854;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85em;
+            font-weight: 600;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+        
+        .tab-btn.active {
+            background: #c79854;
+            color: #0a0a0a;
+            box-shadow: 0 0 15px rgba(199, 152, 84, 0.5);
+        }
+        
+        .tab-content {
+            display: none;
+            background: rgba(22, 33, 62, 0.6);
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #c79854;
+            backdrop-filter: blur(10px);
+        }
+        
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h2 {
+            font-size: 1.1em;
+            color: #c79854;
+            margin: 15px 0 10px 0;
+            border-left: 4px solid #c79854;
+            padding-left: 10px;
+        }
+        
+        h3 {
+            font-size: 0.95em;
+            color: #e8d4b8;
+            margin: 12px 0 8px 0;
+        }
+        
+        .step {
+            background: rgba(10, 10, 10, 0.5);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border-left: 3px solid #c79854;
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: #c79854;
+            color: #0a0a0a;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-weight: bold;
+            margin-right: 8px;
+            font-size: 0.85em;
+        }
+        
+        .skill-card {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #c79854;
+        }
+        
+        .skill-level {
+            display: flex;
+            align-items: center;
+            margin-top: 6px;
+        }
+        
+        .skill-bar {
+            flex: 1;
+            height: 8px;
+            background: #0a0a0a;
+            border-radius: 4px;
+            margin-left: 8px;
+            overflow: hidden;
+        }
+        
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #c79854 0%, #8b6f47 100%);
+            border-radius: 4px;
+            transition: width 0.5s;
+        }
+        
+        p {
+            margin: 8px 0;
+            font-size: 0.9em;
+            color: #d0d0d0;
+        }
+        
+        .highlight {
+            color: #c79854;
+            font-weight: 600;
+        }
+        
+        .tip-box {
+            background: rgba(199, 152, 84, 0.1);
+            border-left: 4px solid #c79854;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        
+        .checklist {
+            margin: 8px 0;
+        }
+        
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            padding: 6px 0;
+        }
+        
+        .checklist-item input {
+            margin-right: 8px;
+            accent-color: #c79854;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 12px;
+            color: #8b6f47;
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📽️ CINEMATOGRAPHER GUIDE 2026</h1>
+        </header>
+        
+        <div class="nav-tabs">
+            <button class="tab-btn active" onclick="showTab('instructions')">Instructions</button>
+            <button class="tab-btn" onclick="showTab('beginner')">Beginner</button>
+            <button class="tab-btn" onclick="showTab('stepbystep')">Step-by-Step</button>
+            <button class="tab-btn" onclick="showTab('skills')">Skills</button>
+            <button class="tab-btn" onclick="showTab('technical')">Technical</button>
+            <button class="tab-btn" onclick="showTab('advanced')">Advanced</button>
+            <button class="tab-btn" onclick="showTab('advtech')">Adv Tech</button>
+            <button class="tab-btn" onclick="showTab('specialized')">Specialized</button>
+            <button class="tab-btn" onclick="showTab('creative')">Creative</button>
+            <button class="tab-btn" onclick="showTab('tools')">Tools</button>
+            <button class="tab-btn" onclick="showTab('career')">Career</button>
+        </div>
+        
+        <div id="instructions" class="tab-content active">
+            <h2>Getting Started</h2>
+            <p>Welcome to the comprehensive cinematographer's guide. This mobile app provides essential knowledge for modern cinematography in 2026.</p>
+            
+            <div class="step">
+                <h3>Understanding Your Role</h3>
+                <p>As a cinematographer (Director of Photography), you are responsible for translating the director's vision into compelling visual imagery through camera work, lighting, and composition.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Essential Equipment Knowledge</h3>
+                <p><span class="highlight">Camera Systems:</span> Master digital cinema cameras (ARRI Alexa 35, RED V-Raptor, Sony Venice 2), understand sensor sizes, dynamic range, and color science.</p>
+                <p><span class="highlight">Lenses:</span> Learn prime vs zoom lenses, focal lengths, aperture control, and how they affect visual storytelling.</p>
+                <p><span class="highlight">Lighting:</span> Study LED panels, HMI lights, tungsten fixtures, and natural light manipulation.</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💡 Pro Tip:</strong> Always test your equipment before the shoot day. Technical problems waste valuable production time and budget.
+            </div>
+            
+            <h2>Pre-Production Essentials</h2>
+            <div class="step">
+                <p><span class="highlight">Script Analysis:</span> Break down the script scene by scene, identifying visual opportunities and technical requirements.</p>
+                <p><span class="highlight">Shot Lists:</span> Collaborate with the director to create detailed shot lists and storyboards.</p>
+                <p><span class="highlight">Location Scouting:</span> Visit locations to assess lighting conditions, power availability, and spatial constraints.</p>
+                <p><span class="highlight">Camera Tests:</span> Conduct tests for look development, lens choices, and lighting setups.</p>
+            </div>
+        </div>
+        
+        <div id="beginner" class="tab-content">
+            <h2>Welcome to Cinematography!</h2>
+            <p>Starting your journey as a cinematographer? This section covers the fundamentals you need to know.</p>
+            
+            <h2>Cinematography Glossary</h2>
+            
+            <div class="skill-card">
+                <h3>📸 Camera Terms</h3>
+                <p><span class="highlight">Aperture:</span> Opening in the lens that controls light and depth of field (f/1.4, f/2.8, f/5.6, etc.)</p>
+                <p><span class="highlight">Shutter Speed:</span> How long the sensor is exposed to light (measured in fractions of a second)</p>
+                <p><span class="highlight">ISO/Gain:</span> Sensor sensitivity to light (higher = brighter but more noise)</p>
+                <p><span class="highlight">White Balance:</span> Adjusting colors so whites appear white under different lighting</p>
+                <p><span class="highlight">Frame Rate:</span> Number of images captured per second (fps)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>💡 Lighting Terms</h3>
+                <p><span class="highlight">Key Light:</span> Main light source illuminating the subject</p>
+                <p><span class="highlight">Fill Light:</span> Secondary light that softens shadows created by key light</p>
+                <p><span class="highlight">Back Light:</span> Light from behind subject, creates separation from background</p>
+                <p><span class="highlight">Practical:</span> Light source visible in frame (lamp, candle, TV, etc.)</p>
+                <p><span class="highlight">Hard Light:</span> Direct light creating sharp, defined shadows</p>
+                <p><span class="highlight">Soft Light:</span> Diffused light creating gentle, gradual shadows</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🎬 Composition Terms</h3>
+                <p><span class="highlight">Rule of Thirds:</span> Dividing frame into 9 equal parts, placing subjects on intersections</p>
+                <p><span class="highlight">Headroom:</span> Space between top of subject's head and top of frame</p>
+                <p><span class="highlight">Lead Room:</span> Space in front of moving subject or where they're looking</p>
+                <p><span class="highlight">Depth of Field:</span> Range of distance that appears in focus</p>
+                <p><span class="highlight">Bokeh:</span> Aesthetic quality of out-of-focus areas</p>
+                <p><span class="highlight">Dutch Angle:</span> Tilted camera creating diagonal horizon (shows unease/tension)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🎥 Shot Types</h3>
+                <p><span class="highlight">EWS (Extreme Wide Shot):</span> Shows entire environment, subject very small</p>
+                <p><span class="highlight">WS (Wide Shot):</span> Full body visible, shows context</p>
+                <p><span class="highlight">MS (Medium Shot):</span> Waist up, conversational distance</p>
+                <p><span class="highlight">CU (Close-Up):</span> Head and shoulders, shows emotion</p>
+                <p><span class="highlight">ECU (Extreme Close-Up):</span> Eyes, mouth, hands - intimate detail</p>
+                <p><span class="highlight">OTS (Over-the-Shoulder):</span> Shot from behind one person looking at another</p>
+            </div>
+            
+            <h2>The Exposure Triangle</h2>
+            <p>Three elements control exposure - changing one requires adjusting others:</p>
+            
+            <div class="step">
+                <h3>1. Aperture (f-stop)</h3>
+                <p><span class="highlight">Controls:</span> Amount of light + Depth of field</p>
+                <p><span class="highlight">Lower number (f/1.4):</span> More light, shallow focus (blurry background)</p>
+                <p><span class="highlight">Higher number (f/16):</span> Less light, deep focus (everything sharp)</p>
+                <p><span class="highlight">Beginner tip:</span> Use f/2.8-f/5.6 for balanced results</p>
+            </div>
+            
+            <div class="step">
+                <h3>2. Shutter Speed</h3>
+                <p><span class="highlight">Controls:</span> Motion blur</p>
+                <p><span class="highlight">180° rule:</span> Shutter speed should be 2x your frame rate (24fps = 1/48s)</p>
+                <p><span class="highlight">Faster shutter:</span> Less light, sharper motion (sports, action)</p>
+                <p><span class="highlight">Slower shutter:</span> More light, motion blur (dreamy, artistic)</p>
+            </div>
+            
+            <div class="step">
+                <h3>3. ISO/Gain</h3>
+                <p><span class="highlight">Controls:</span> Sensor sensitivity</p>
+                <p><span class="highlight">Lower ISO (100-800):</span> Clean image, needs more light</p>
+                <p><span class="highlight">Higher ISO (1600+):</span> Brighter in low light, but adds grain/noise</p>
+                <p><span class="highlight">Beginner tip:</span> Start at native ISO, adjust aperture/lighting first</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎓 Learning Path:</strong> Master aperture first (affects look most), then shutter speed (usually stays at 180°), finally ISO (last resort for exposure).
+            </div>
+            
+            <h2>Basic Camera Movements</h2>
+            
+            <div class="skill-card">
+                <h3>Pan</h3>
+                <p>Horizontal rotation on tripod. Follow action, reveal space, or create connection between subjects.</p>
+                <p><span class="highlight">Tip:</span> Start and end on static frames. Movement should be smooth and motivated.</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Tilt</h3>
+                <p>Vertical rotation on tripod. Reveal height, show relationships, or dramatic reveals.</p>
+                <p><span class="highlight">Tip:</span> Tilt up = power/grandeur. Tilt down = vulnerability/detail.</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Dolly/Track</h3>
+                <p>Camera moves toward or away from subject on wheels/tracks. Creates depth and immersion.</p>
+                <p><span class="highlight">Dolly in:</span> Intensifies emotion, draws viewer closer</p>
+                <p><span class="highlight">Dolly out:</span> Reveals context, creates distance</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Truck/Tracking</h3>
+                <p>Camera moves left or right parallel to subject. Follows action or reveals environment.</p>
+                <p><span class="highlight">Tip:</span> Keep same distance from subject for smooth tracking shots.</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Pedestal</h3>
+                <p>Camera moves up or down vertically (not tilting). Changes perspective and reveals layers.</p>
+                <p><span class="highlight">Tip:</span> Useful for adjusting height while keeping horizon level.</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Zoom</h3>
+                <p>Lens focal length changes (not camera movement). Changes framing without moving camera.</p>
+                <p><span class="highlight">Caution:</span> Can look dated or amateurish. Use sparingly and with purpose.</p>
+            </div>
+            
+            <h2>Your First Shoot Checklist</h2>
+            
+            <div class="checklist">
+                <div class="checklist-item">
+                    <input type="checkbox" id="first1">
+                    <label for="first1">Camera fully charged + backup battery</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first2">
+                    <label for="first2">Memory cards empty and formatted</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first3">
+                    <label for="first3">Lens cleaned and tested</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first4">
+                    <label for="first4">Tripod/stabilization ready</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first5">
+                    <label for="first5">Basic lighting kit (even a reflector helps)</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first6">
+                    <label for="first6">Shot list written down</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first7">
+                    <label for="first7">Arrived 30 min early to scout location</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first8">
+                    <label for="first8">Set white balance for lighting conditions</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first9">
+                    <label for="first9">Test recording - check audio levels too</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="first10">
+                    <label for="first10">Communicate plan with subject/team</label>
+                </div>
+            </div>
+            
+            <h2>Reading a Light Meter</h2>
+            
+            <div class="step">
+                <h3>Incident Metering (Recommended)</h3>
+                <p>Place meter at subject position pointing toward camera. Measures light falling ON subject.</p>
+                <p><span class="highlight">Advantage:</span> Accurate regardless of subject color. Professional standard.</p>
+                <p><span class="highlight">How to use:</span> Set your ISO and shutter speed on meter, it tells you the f-stop needed.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Reflective Metering</h3>
+                <p>Point meter from camera position toward subject. Measures light bouncing OFF subject.</p>
+                <p><span class="highlight">Caution:</span> Fooled by very bright or dark subjects (snow, dark clothing).</p>
+                <p><span class="highlight">Use for:</span> Quick checks, landscapes, when you can't reach subject.</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>📱 Budget Option:</strong> Phone apps like Cine Meter II work surprisingly well for incident metering. Also learn to read camera histograms and zebras - they're free tools built into most cameras!
+            </div>
+            
+            <h2>Common Beginner Mistakes</h2>
+            
+            <div class="step">
+                <p><span class="highlight">❌ Too much headroom:</span> Don't center subject's head in frame. Eyes should be in upper third.</p>
+                <p><span class="highlight">❌ No lead room:</span> Give subjects space to "look into" or move toward.</p>
+                <p><span class="highlight">❌ Autofocus hunting:</span> Use manual focus for professional results. Practice focus pulling.</p>
+                <p><span class="highlight">❌ Ignoring audio:</span> Image is half the story. Bad audio ruins good footage.</p>
+                <p><span class="highlight">❌ Unstable handheld:</span> If not using tripod/gimbal, brace yourself or camera properly.</p>
+                <p><span class="highlight">❌ Not white balancing:</span> Take 5 seconds to set white balance. Fixes in post never look as good.</p>
+                <p><span class="highlight">❌ Shooting everything wide:</span> Vary your shot sizes for visual interest and pacing.</p>
+            </div>
+        </div>
+        
+        <div id="stepbystep" class="tab-content">
+            <h2>Production Workflow</h2>
+            
+            <div class="step">
+                <span class="step-number">1</span>
+                <strong>Arrive Early</strong>
+                <p>Get to set 30-60 minutes before call time to coordinate with the gaffer and grip department.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">2</span>
+                <strong>Review Shot List</strong>
+                <p>Meet with the director to confirm the day's shots and discuss any creative adjustments.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">3</span>
+                <strong>Block the Scene</strong>
+                <p>Watch actors rehearse, determine camera positions, movements, and lens choices that best serve the story.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">4</span>
+                <strong>Set Lighting</strong>
+                <p>Work with your gaffer to establish the lighting design - key light, fill, back light, and practicals.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">5</span>
+                <strong>Camera Setup</strong>
+                <p>Configure camera settings: frame rate, shutter angle, ISO, white balance, and monitor LUTs.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">6</span>
+                <strong>Rehearse & Adjust</strong>
+                <p>Do technical rehearsals, refine focus marks, adjust lighting for best exposure and mood.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">7</span>
+                <strong>Shoot Takes</strong>
+                <p>Monitor exposure, focus, composition, and performance. Communicate with camera operators and 1st AC.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">8</span>
+                <strong>Review Footage</strong>
+                <p>Check playback for technical issues, work with DIT to verify proper exposure and color.</p>
+            </div>
+            
+            <div class="step">
+                <span class="step-number">9</span>
+                <strong>Wrap & Prep</strong>
+                <p>Secure equipment, review next day's schedule, communicate needs for upcoming scenes.</p>
+            </div>
+            
+            <h2>Daily Checklist</h2>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <input type="checkbox" id="check1">
+                    <label for="check1">Camera batteries charged</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check2">
+                    <label for="check2">Memory cards formatted</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check3">
+                    <label for="check3">Lens kit inspected</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check4">
+                    <label for="check4">White balance set</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check5">
+                    <label for="check5">Exposure checked with waveform</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check6">
+                    <label for="check6">Focus marks confirmed</label>
+                </div>
+                <div class="checklist-item">
+                    <input type="checkbox" id="check7">
+                    <label for="check7">Communication with DIT established</label>
+                </div>
+            </div>
+        </div>
+        
+        <div id="skills" class="tab-content">
+            <h2>Essential Skills</h2>
+            
+            <div class="skill-card">
+                <h3>Camera Operation</h3>
+                <p>Master camera settings, menus, and technical specifications across multiple camera systems.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Lighting Design</h3>
+                <p>Understand three-point lighting, color temperature, quality of light, and advanced techniques like negative fill and practicals.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Composition & Framing</h3>
+                <p>Apply rule of thirds, leading lines, headroom, look room, and dynamic composition principles.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Exposure Control</h3>
+                <p>Use waveforms, histograms, false color, and zebras to achieve proper exposure and protect highlights.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Color Theory</h3>
+                <p>Understand color psychology, complementary colors, color contrast, and how color affects emotional tone.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Camera Movement</h3>
+                <p>Execute and direct dolly shots, steadicam, crane, gimbal, and drone operations.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 78%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Collaboration</h3>
+                <p>Communicate effectively with directors, gaffers, grips, production designers, and post-production teams.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>Quickly adapt to changing conditions, technical failures, time constraints, and creative challenges.</p>
+                <div class="skill-level">
+                    <span>Proficiency:</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 87%"></div></div>
+                </div>
+            </div>
+            
+            <div class="tip-box">
+                <strong>📚 Continuous Learning:</strong> Study films, analyze cinematography breakdowns, attend workshops, and stay updated with new camera technology and techniques.
+            </div>
+            
+            <h2>Key Technical Knowledge</h2>
+            <div class="step">
+                <p><span class="highlight">Frame Rates:</span> 24fps (cinematic), 30fps (broadcast), 60fps+ (slow motion)</p>
+                <p><span class="highlight">Shutter Angle:</span> 180° standard (1/48s at 24fps), 90° for sharper motion, 270° for motion blur</p>
+                <p><span class="highlight">ISO/Gain:</span> Native ISO for best dynamic range, dual native ISO cameras</p>
+                <p><span class="highlight">Color Space:</span> Rec.709, DCI-P3, Rec.2020 for HDR</p>
+                <p><span class="highlight">Aspect Ratios:</span> 16:9 (standard), 2.39:1 (anamorphic/cinematic), 1.85:1 (theatrical)</p>
+            </div>
+        </div>
+        
+        <div id="technical" class="tab-content">
+            <h2>Lens Guide</h2>
+            
+            <div class="skill-card">
+                <h3>Ultra Wide: 14-24mm</h3>
+                <p><span class="highlight">Use for:</span> Establishing shots, landscapes, tight interiors, dramatic perspective</p>
+                <p><span class="highlight">Characteristics:</span> Extreme depth of field, distortion at edges, exaggerated sense of space</p>
+                <p><span class="highlight">Caution:</span> Avoid close-ups of faces - unflattering distortion</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Wide: 24-35mm</h3>
+                <p><span class="highlight">Use for:</span> Environmental portraits, walk-and-talk scenes, immersive POV shots</p>
+                <p><span class="highlight">Characteristics:</span> Natural perspective, good depth of field, versatile for handheld work</p>
+                <p><span class="highlight">Sweet Spot:</span> 28mm - most natural wide angle to human vision</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Standard: 40-58mm</h3>
+                <p><span class="highlight">Use for:</span> General coverage, natural-looking shots, documentary style</p>
+                <p><span class="highlight">Characteristics:</span> Mimics human eye perspective, minimal distortion</p>
+                <p><span class="highlight">Classic Choice:</span> 50mm - "nifty fifty" - affordable, fast, sharp</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Portrait: 85-135mm</h3>
+                <p><span class="highlight">Use for:</span> Close-ups, interviews, flattering portraits, isolating subjects</p>
+                <p><span class="highlight">Characteristics:</span> Shallow depth of field, beautiful bokeh, compressed perspective</p>
+                <p><span class="highlight">Perfect for:</span> Emotional intimate scenes, beauty shots</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Telephoto: 200mm+</h3>
+                <p><span class="highlight">Use for:</span> Sports, wildlife, extreme compression, surveillance shots</p>
+                <p><span class="highlight">Characteristics:</span> Very shallow DOF, flattened perspective, requires stabilization</p>
+                <p><span class="highlight">Creative Use:</span> Voyeuristic feel, distant observation</p>
+            </div>
+            
+            <h2>Lighting Ratios</h2>
+            
+            <div class="step">
+                <h3>1:1 Ratio - Flat Lighting</h3>
+                <p>Key and fill light at equal intensity. Creates even, shadowless lighting.</p>
+                <p><span class="highlight">Use for:</span> Commercials, beauty shots, comedy, high-key scenes</p>
+            </div>
+            
+            <div class="step">
+                <h3>2:1 Ratio - Subtle Modeling</h3>
+                <p>Key light twice as bright as fill. Gentle shadows, natural look.</p>
+                <p><span class="highlight">Use for:</span> Interviews, drama, standard narrative cinematography</p>
+            </div>
+            
+            <div class="step">
+                <h3>4:1 Ratio - Dramatic Contrast</h3>
+                <p>Key light four times brighter than fill. Strong shadows, defined features.</p>
+                <p><span class="highlight">Use for:</span> Film noir, thrillers, moody character studies</p>
+            </div>
+            
+            <div class="step">
+                <h3>8:1+ Ratio - High Contrast</h3>
+                <p>Very strong key with minimal fill. Deep shadows, dramatic chiaroscuro.</p>
+                <p><span class="highlight">Use for:</span> Horror, suspense, stylized noir, music videos</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💡 Ratio Tip:</strong> Measure with a light meter. Read key side, then fill side. Difference in stops = ratio (1 stop = 2:1, 2 stops = 4:1, 3 stops = 8:1)
+            </div>
+            
+            <h2>Camera Settings Quick Reference</h2>
+            
+            <div class="skill-card">
+                <h3>🎬 Narrative/Film</h3>
+                <p><span class="highlight">Frame Rate:</span> 23.976fps or 24fps</p>
+                <p><span class="highlight">Shutter:</span> 180° (1/48s or 1/50s)</p>
+                <p><span class="highlight">ISO:</span> Native ISO (usually 800 or 3200)</p>
+                <p><span class="highlight">Color:</span> Log profile (S-Log3, Log-C, V-Log)</p>
+                <p><span class="highlight">Aspect:</span> 2.39:1 or 1.85:1</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🎤 Interview/Documentary</h3>
+                <p><span class="highlight">Frame Rate:</span> 24fps or 30fps</p>
+                <p><span class="highlight">Shutter:</span> 180° (1/50s or 1/60s)</p>
+                <p><span class="highlight">ISO:</span> Native or +1 stop if low light</p>
+                <p><span class="highlight">Color:</span> Rec.709 or light log</p>
+                <p><span class="highlight">Aspect:</span> 16:9</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🏃 Run-and-Gun/Event</h3>
+                <p><span class="highlight">Frame Rate:</span> 30fps or 60fps</p>
+                <p><span class="highlight">Shutter:</span> 180° or faster for motion</p>
+                <p><span class="highlight">ISO:</span> Auto ISO with ceiling limit</p>
+                <p><span class="highlight">Color:</span> Standard profile for quick turnaround</p>
+                <p><span class="highlight">Stabilization:</span> IBIS + gimbal/steadicam</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🎵 Slow Motion</h3>
+                <p><span class="highlight">Frame Rate:</span> 60fps (2.5x), 120fps (5x), 240fps+ (10x+)</p>
+                <p><span class="highlight">Shutter:</span> 180° (1/120, 1/240, 1/480)</p>
+                <p><span class="highlight">ISO:</span> Higher due to faster shutter</p>
+                <p><span class="highlight">Lighting:</span> Need more light - shutter is faster</p>
+                <p><span class="highlight">Storage:</span> High data rates - prepare accordingly</p>
+            </div>
+            
+            <h2>Aspect Ratio Guide</h2>
+            
+            <div class="step">
+                <h3>16:9 (1.78:1) - Standard HD</h3>
+                <p><span class="highlight">Feel:</span> Modern, televisual, comfortable</p>
+                <p><span class="highlight">Best for:</span> TV shows, web content, documentaries, corporate videos</p>
+            </div>
+            
+            <div class="step">
+                <h3>1.85:1 - American Theatrical</h3>
+                <p><span class="highlight">Feel:</span> Cinematic but intimate, balanced</p>
+                <p><span class="highlight">Best for:</span> Dramas, comedies, character-driven stories</p>
+            </div>
+            
+            <div class="step">
+                <h3>2.39:1 - Anamorphic/Scope</h3>
+                <p><span class="highlight">Feel:</span> Epic, prestigious, immersive</p>
+                <p><span class="highlight">Best for:</span> Action films, westerns, sci-fi, grand narratives</p>
+            </div>
+            
+            <div class="step">
+                <h3>1:1 - Square</h3>
+                <p><span class="highlight">Feel:</span> Confined, intimate, social media-friendly</p>
+                <p><span class="highlight">Best for:</span> Instagram content, artistic portraits, music videos</p>
+            </div>
+            
+            <div class="step">
+                <h3>9:16 - Vertical</h3>
+                <p><span class="highlight">Feel:</span> Mobile-first, modern, personal</p>
+                <p><span class="highlight">Best for:</span> TikTok, Instagram Reels, Snapchat, mobile storytelling</p>
+            </div>
+            
+            <h2>Dynamic Range & Sensors</h2>
+            
+            <div class="skill-card">
+                <h3>Understanding Dynamic Range</h3>
+                <p>Dynamic range is the difference between the darkest and brightest parts of an image the sensor can capture.</p>
+                <p><span class="highlight">Measured in stops:</span> Each stop = 2x the light</p>
+                <p><span class="highlight">High-end cinema:</span> 14-16 stops</p>
+                <p><span class="highlight">Mid-range:</span> 12-14 stops</p>
+                <p><span class="highlight">Consumer cameras:</span> 10-12 stops</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Sensor Sizes</h3>
+                <p><span class="highlight">Full Frame (36x24mm):</span> Shallow DOF, low-light performance, "cinematic" bokeh</p>
+                <p><span class="highlight">Super 35mm (24x13mm):</span> Standard cinema size, balanced DOF, wide lens compatibility</p>
+                <p><span class="highlight">Micro Four Thirds:</span> 2x crop factor, deeper DOF, compact/lightweight system</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⚙️ Pro Tip:</strong> Bigger sensor ≠ better image. Super 35mm is still the industry standard for cinema because it offers the best balance of depth of field control, lens availability, and practical handling.
+            </div>
+            
+            <h2>Color Temperature Reference</h2>
+            
+            <div class="step">
+                <p><span class="highlight">1850K:</span> Candlelight - warm orange glow</p>
+                <p><span class="highlight">2700-3000K:</span> Tungsten bulbs - warm interior lighting</p>
+                <p><span class="highlight">3200K:</span> Standard tungsten film lights</p>
+                <p><span class="highlight">4100-4500K:</span> Cool white fluorescent, moonlight</p>
+                <p><span class="highlight">5600K:</span> Daylight, electronic flash, HMI lights</p>
+                <p><span class="highlight">6500K:</span> Overcast sky, shade</p>
+                <p><span class="highlight">7000-8000K:</span> Blue sky, dusk</p>
+                <p><span class="highlight">10000K+:</span> Deep blue sky</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎨 Creative Use:</strong> Mix color temperatures for depth - warm practicals against cool window light creates dimensional, cinematic imagery. Not everything needs to match!
+            </div>
+        </div>
+        
+        <div id="advanced" class="tab-content">
+            <h2>Advanced Cinematography Techniques</h2>
+            
+            <h2>Shooting for VFX</h2>
+            
+            <div class="skill-card">
+                <h3>Green/Blue Screen Setup</h3>
+                <p><span class="highlight">Screen choice:</span> Green for most subjects, blue for green costumes/props</p>
+                <p><span class="highlight">Lighting:</span> Light screen separately from subject - even, wrinkle-free illumination</p>
+                <p><span class="highlight">Distance:</span> Subject minimum 6-8 feet from screen to avoid spill</p>
+                <p><span class="highlight">Edge lighting:</span> Back/rim light helps separate subject from green</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Tracking Markers</h3>
+                <p>Place high-contrast markers (orange tennis balls, tracking dots) for VFX team to track camera movement.</p>
+                <p><span class="highlight">Placement:</span> Different depths, not in straight lines, visible throughout shot</p>
+                <p><span class="highlight">Quantity:</span> Minimum 4 visible at all times, more for complex movements</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Plate Photography</h3>
+                <p><span class="highlight">Clean plate:</span> Identical shot without actors/elements for removal work</p>
+                <p><span class="highlight">HDRI:</span> 360° spherical images for lighting reference in CG</p>
+                <p><span class="highlight">Gray/chrome balls:</span> Capture lighting direction and color for VFX matching</p>
+                <p><span class="highlight">Locked camera:</span> Any camera movement must be precisely repeatable or motion-controlled</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎯 VFX Pro Tip:</strong> Shoot everything at highest quality possible - VFX work degrades image. Use minimal compression, maximum bit depth, and provide VFX supervisor with camera reports.
+            </div>
+            
+            <h2>HDR Workflow</h2>
+            
+            <div class="step">
+                <h3>Understanding HDR</h3>
+                <p>High Dynamic Range delivers brighter highlights and deeper blacks than standard video (SDR).</p>
+                <p><span class="highlight">HDR10:</span> Industry standard, static metadata, 1000 nits</p>
+                <p><span class="highlight">Dolby Vision:</span> Dynamic metadata, scene-by-scene optimization, up to 4000 nits</p>
+                <p><span class="highlight">HLG:</span> Broadcast HDR, backward compatible with SDR displays</p>
+            </div>
+            
+            <div class="step">
+                <h3>Shooting for HDR</h3>
+                <p><span class="highlight">Exposure:</span> Protect highlights - HDR displays can show extreme brightness</p>
+                <p><span class="highlight">Monitoring:</span> Use HDR-capable monitor or trust scopes (waveform shows extended range)</p>
+                <p><span class="highlight">Log recording:</span> Essential - captures wide dynamic range for HDR grading</p>
+                <p><span class="highlight">Lighting ratios:</span> Can be more extreme - HDR handles contrast better</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⚠️ HDR Caution:</strong> Always deliver both HDR and SDR versions. Not all viewers have HDR displays, and HDR content looks terrible on SDR screens without proper conversion.
+            </div>
+            
+            <h2>Advanced Gimbal Techniques</h2>
+            
+            <div class="skill-card">
+                <h3>The "Invisible" Gimbal Shot</h3>
+                <p>Mimic natural camera movement, not robotic smoothness. Add subtle imperfections.</p>
+                <p><span class="highlight">Technique:</span> Lead with your body, gimbal follows. Don't stare at monitor while moving.</p>
+                <p><span class="highlight">Speed ramping:</span> Start slow, accelerate through movement, slow before stopping</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Dutch Roll</h3>
+                <p>Rotate gimbal while moving - creates disorienting, dynamic energy.</p>
+                <p><span class="highlight">Use for:</span> Action sequences, music videos, stylized content</p>
+                <p><span class="highlight">Caution:</span> Can induce motion sickness - use sparingly</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Orbit Shot</h3>
+                <p>Circle subject while gimbal auto-tracks their face. Classic "hero" reveal.</p>
+                <p><span class="highlight">Setup:</span> Enable object tracking, walk in smooth circle at consistent radius</p>
+                <p><span class="highlight">Pro tip:</span> Subject should rotate opposite direction for more dramatic effect</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Inception Mode</h3>
+                <p>Roll camera 360° on gimbal axis while moving forward/backward.</p>
+                <p><span class="highlight">Effect:</span> World appears to rotate around subject</p>
+                <p><span class="highlight">Difficulty:</span> High - requires practice and steady walking</p>
+            </div>
+            
+            <h2>Night Cinematography</h2>
+            
+            <div class="step">
+                <h3>"Day for Night" Technique</h3>
+                <p>Shoot during day to fake nighttime. Underexpose 2-3 stops, cool white balance (3200K).</p>
+                <p><span class="highlight">Best time:</span> Overcast days or open shade</p>
+                <p><span class="highlight">Avoid:</span> Direct sunlight, sky in frame (too bright to fake)</p>
+                <p><span class="highlight">Post:</span> Crush blacks, add blue tint, reduce saturation</p>
+            </div>
+            
+            <div class="step">
+                <h3>True Night Shooting</h3>
+                <p><span class="highlight">Lighting strategy:</span> Motivated sources - streetlights, car headlights, windows, fire</p>
+                <p><span class="highlight">Camera settings:</span> Wide aperture (f/1.4-2.8), high native ISO, 180° shutter</p>
+                <p><span class="highlight">Negative fill:</span> Use black flags to deepen shadows, increase contrast</p>
+                <p><span class="highlight">Fog/haze:</span> Atmosphere catches light beams, adds depth and mood</p>
+            </div>
+            
+            <div class="step">
+                <h3>Moonlight Simulation</h3>
+                <p>Use HMI or daylight-balanced LED from high angle. Color temp 5600K-6500K for blue moonlight.</p>
+                <p><span class="highlight">Intensity:</span> Surprisingly bright - moon acts like dim sun</p>
+                <p><span class="highlight">Direction:</span> Single source from 45° above, creates realistic shadows</p>
+            </div>
+            
+            <h2>Weather Cinematography</h2>
+            
+            <div class="skill-card">
+                <h3>Rain</h3>
+                <p><span class="highlight">Visibility:</span> Backlight rain to see drops - front light makes rain invisible</p>
+                <p><span class="highlight">Exposure:</span> Slight overexposure helps see raindrops against dark backgrounds</p>
+                <p><span class="highlight">Protection:</span> Rain covers essential - or plastic bag with lens hole in emergency</p>
+                <p><span class="highlight">Fake rain:</span> Rain towers/rain bars + backlight. Real rain often doesn't read on camera.</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Fog/Mist</h3>
+                <p><span class="highlight">Natural fog:</span> Shoot early morning or after rain for free atmosphere</p>
+                <p><span class="highlight">Artificial fog:</span> Hazer for subtle atmosphere, fog machine for thick fog</p>
+                <p><span class="highlight">Lighting:</span> Light beams become visible, creates depth and dimension</p>
+                <p><span class="highlight">Exposure:</span> Fog acts as natural diffusion - softens light, reduces contrast</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Snow</h3>
+                <p><span class="highlight">Exposure:</span> Overexpose +1 to +2 stops to keep snow white (camera wants to make it gray)</p>
+                <p><span class="highlight">Falling snow:</span> Needs backlight to be visible, faster shutter (1/100+) to freeze flakes</p>
+                <p><span class="highlight">White balance:</span> Slightly cool (5600-6500K) for crisp winter feel</p>
+                <p><span class="highlight">Protection:</span> Cold drains batteries fast - keep spares warm in pockets</p>
+            </div>
+            
+            <h2>Advanced Lighting Techniques</h2>
+            
+            <div class="step">
+                <h3>Negative Fill</h3>
+                <p>Using black fabric/flags to absorb light and deepen shadows intentionally.</p>
+                <p><span class="highlight">Purpose:</span> Increase contrast, create dramatic mood, sculpt faces</p>
+                <p><span class="highlight">Placement:</span> Opposite key light, close to subject</p>
+                <p><span class="highlight">Effect:</span> More powerful than you'd think - subtracting light is as important as adding</p>
+            </div>
+            
+            <div class="step">
+                <h3>Book Light</h3>
+                <p>Bounce light off white surface, then diffuse through silk/diffusion frame.</p>
+                <p><span class="highlight">Result:</span> Incredibly soft, wrap-around light - flattering for close-ups</p>
+                <p><span class="highlight">Setup:</span> Light → bounce board → diffusion → subject</p>
+                <p><span class="highlight">Use for:</span> Beauty, interviews, commercial work</p>
+            </div>
+            
+            <div class="step">
+                <h3>Practical Integration</h3>
+                <p>Using visible light sources (lamps, candles, screens) as key or motivated lighting.</p>
+                <p><span class="highlight">Dimming:</span> Put practicals on dimmers for control</p>
+                <p><span class="highlight">Bulb swaps:</span> Replace practical bulbs with higher wattage or daylight-balanced</p>
+                <p><span class="highlight">Hidden rigging:</span> Place powerful lights near practicals to "cheat" their brightness</p>
+            </div>
+            
+            <div class="step">
+                <h3>Rembrandt Lighting</h3>
+                <p>Key light 45° to side and above, creating triangle of light on cheek opposite light source.</p>
+                <p><span class="highlight">Classic portrait technique:</span> Named after painter Rembrandt</p>
+                <p><span class="highlight">Mood:</span> Dramatic, sophisticated, timeless</p>
+                <p><span class="highlight">Setup:</span> Key at 45°, fill at camera, optional back light for separation</p>
+            </div>
+            
+            <h2>Complex Camera Rigging</h2>
+            
+            <div class="skill-card">
+                <h3>Car/Vehicle Mounts</h3>
+                <p><span class="highlight">Hostess tray:</span> Mounts on car door, camera inside looking at driver</p>
+                <p><span class="highlight">Hood mount:</span> Suction cups on hood, dramatic low angle POV shots</p>
+                <p><span class="highlight">Speed rail rig:</span> Custom frame spanning vehicle for complex angles</p>
+                <p><span class="highlight">Safety:</span> Always use safety cables, check weight ratings, close roads if possible</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Wire Work/Cable Cam</h3>
+                <p><span class="highlight">Cable cam:</span> Camera slides on tensioned cable for impossible angles (over crowds, across spaces)</p>
+                <p><span class="highlight">Vertical drops:</span> Camera descends from height on controlled cable</p>
+                <p><span class="highlight">Planning:</span> Requires rigging team, structural analysis, safety engineering</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Underwater Housing</h3>
+                <p><span class="highlight">Depth rating:</span> Know your housing limits (snorkel vs scuba depths)</p>
+                <p><span class="highlight">Dome ports:</span> For above/below water split shots</p>
+                <p><span class="highlight">Lighting:</span> Water absorbs color - red disappears first. Bring underwater lights.</p>
+                <p><span class="highlight">Focus:</span> Water magnifies - recalibrate focus marks, use smaller aperture</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⚠️ Safety First:</strong> Advanced rigging can be dangerous. Always work with experienced rigging grips, use redundant safety systems, and never compromise safety for a shot.
+            </div>
+            
+            <h2>High-Speed Cinematography</h2>
+            
+            <div class="step">
+                <h3>Frame Rate Selection</h3>
+                <p><span class="highlight">60fps (2.5x slow):</span> Subtle slow-mo, sports, action</p>
+                <p><span class="highlight">120fps (5x slow):</span> Dramatic slow-mo, impacts, expressions</p>
+                <p><span class="highlight">240fps (10x slow):</span> Extreme slow-mo, liquid, particles, destruction</p>
+                <p><span class="highlight">1000fps+:</span> Scientific/specialty cameras - explosions, bullets, physics</p>
+            </div>
+            
+            <div class="step">
+                <h3>High-Speed Challenges</h3>
+                <p><span class="highlight">Light requirements:</span> Need 2x-10x more light (faster shutter requires it)</p>
+                <p><span class="highlight">Storage:</span> Data rates increase proportionally - 240fps = 10x the file size</p>
+                <p><span class="highlight">Audio:</span> No sync sound at high speeds - record separately at normal speed</p>
+                <p><span class="highlight">Action timing:</span> Things happen faster than expected - rehearse extensively</p>
+            </div>
+            
+            <h2>Multi-Camera Sync</h2>
+            
+            <div class="step">
+                <p><span class="highlight">Timecode sync:</span> All cameras locked to same timecode generator for perfect alignment</p>
+                <p><span class="highlight">Genlock:</span> Synchronizes sensor scanning for multi-cam VFX work</p>
+                <p><span class="highlight">Matching cameras:</span> Same model, same settings, same lenses for seamless cutting</p>
+                <p><span class="highlight">LUT consistency:</span> Apply identical color LUT across all cameras for matching look</p>
+            </div>
+        </div>
+        
+        <div id="creative" class="tab-content">
+            <h2>Visual Storytelling Principles</h2>
+            
+            <div class="step">
+                <h3>The Language of Shots</h3>
+                <p><span class="highlight">Wide shots:</span> Establish location, show isolation, create distance</p>
+                <p><span class="highlight">Medium shots:</span> Conversation, relationship, human connection</p>
+                <p><span class="highlight">Close-ups:</span> Emotion, intimacy, internal thought</p>
+                <p><span class="highlight">Extreme close-ups:</span> Detail, tension, sensory experience</p>
+                <p>Every shot size conveys psychological meaning - choose deliberately.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Camera Angles & Psychology</h3>
+                <p><span class="highlight">Low angle (looking up):</span> Power, dominance, heroism, intimidation</p>
+                <p><span class="highlight">High angle (looking down):</span> Vulnerability, weakness, submission</p>
+                <p><span class="highlight">Eye level:</span> Equality, neutrality, reality</p>
+                <p><span class="highlight">Dutch/canted angle:</span> Unease, disorientation, chaos, instability</p>
+                <p><span class="highlight">POV shots:</span> Identification, immersion, subjective experience</p>
+            </div>
+            
+            <div class="step">
+                <h3>Movement as Emotion</h3>
+                <p><span class="highlight">Push in (dolly forward):</span> Increasing intensity, discovery, focus</p>
+                <p><span class="highlight">Pull out (dolly back):</span> Revelation, isolation, growing awareness</p>
+                <p><span class="highlight">Lateral tracking:</span> Journey, progress, following action</p>
+                <p><span class="highlight">Circling/orbiting:</span> Admiration, assessment, godlike observation</p>
+                <p><span class="highlight">Handheld shake:</span> Urgency, chaos, realism, documentary feel</p>
+                <p><span class="highlight">Locked-off/static:</span> Objectivity, stillness, contemplation, tension</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎬 Storytelling Truth:</strong> Every technical choice is a creative choice. There is no "neutral" camera position - even eye level and static conveys specific meaning.
+            </div>
+            
+            <h2>Genre-Specific Lighting</h2>
+            
+            <div class="skill-card">
+                <h3>🔪 Horror/Thriller</h3>
+                <p><span class="highlight">Approach:</span> High contrast, deep shadows, practical sources, underlighting</p>
+                <p><span class="highlight">Color:</span> Desaturated with cool blue or sickly green tones</p>
+                <p><span class="highlight">Direction:</span> Light from below, side lighting, avoid fill light</p>
+                <p><span class="highlight">Techniques:</span> Negative fill, motivated darkness, practical flicker</p>
+                <p><span class="highlight">Goal:</span> Create unease through absence of light and harsh shadows</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>❤️ Romance/Drama</h3>
+                <p><span class="highlight">Approach:</span> Soft, flattering light, warm tones, gentle shadows</p>
+                <p><span class="highlight">Color:</span> Warm golden hour light, candlelight, sunset hues</p>
+                <p><span class="highlight">Direction:</span> Beauty lighting (45° key, soft fill), backlight for glow</p>
+                <p><span class="highlight">Techniques:</span> Diffusion, practical lamps, motivated naturalism</p>
+                <p><span class="highlight">Goal:</span> Enhance beauty, create intimacy, evoke warmth</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>💥 Action/Adventure</h3>
+                <p><span class="highlight">Approach:</span> High contrast, saturated colors, hard light, dynamic sources</p>
+                <p><span class="highlight">Color:</span> Orange/teal, primary colors, bold complementary contrasts</p>
+                <p><span class="highlight">Direction:</span> Strong backlight, rim light, motivated environmental sources</p>
+                <p><span class="highlight">Techniques:</span> Practical explosions, colored gels, movement with light</p>
+                <p><span class="highlight">Goal:</span> Energy, clarity in fast motion, separation from background</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>📺 Comedy</h3>
+                <p><span class="highlight">Approach:</span> Bright, even lighting, minimal shadows, high-key</p>
+                <p><span class="highlight">Color:</span> Natural, slightly warm, saturated colors</p>
+                <p><span class="highlight">Direction:</span> 2:1 ratio or flatter, well-lit faces for expressions</p>
+                <p><span class="highlight">Techniques:</span> Ring lights, bounce light, avoid moodiness</p>
+                <p><span class="highlight">Goal:</span> Visibility of physical comedy, upbeat cheerful mood</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>🎥 Documentary/Realism</h3>
+                <p><span class="highlight">Approach:</span> Natural light priority, motivated sources, minimal intervention</p>
+                <p><span class="highlight">Color:</span> True to environment, avoid stylization</p>
+                <p><span class="highlight">Direction:</span> Use available light, subtle augmentation only</p>
+                <p><span class="highlight">Techniques:</span> Bounce cards, LED panels for fill, practical integration</p>
+                <p><span class="highlight">Goal:</span> Authenticity, invisible cinematography, truth over beauty</p>
+            </div>
+            
+            <h2>Color Palette Psychology</h2>
+            
+            <div class="step">
+                <h3>🔴 Red Palette</h3>
+                <p><span class="highlight">Emotions:</span> Passion, danger, anger, love, violence, intensity</p>
+                <p><span class="highlight">Use in:</span> Action climaxes, romantic tension, horror, warnings</p>
+                <p><span class="highlight">Examples:</span> "American Beauty" roses, "Schindler's List" red coat</p>
+            </div>
+            
+            <div class="step">
+                <h3>🔵 Blue Palette</h3>
+                <p><span class="highlight">Emotions:</span> Sadness, isolation, cold, technology, calm, melancholy</p>
+                <p><span class="highlight">Use in:</span> Night scenes, sci-fi, depression, emotional distance</p>
+                <p><span class="highlight">Examples:</span> "Blade Runner" neo-noir, "Her" lonely futures</p>
+            </div>
+            
+            <div class="step">
+                <h3>🟡 Yellow/Gold Palette</h3>
+                <p><span class="highlight">Emotions:</span> Warmth, nostalgia, happiness, hope, optimism</p>
+                <p><span class="highlight">Use in:</span> Flashbacks, golden hour romance, childhood memories</p>
+                <p><span class="highlight">Examples:</span> Wes Anderson films, "La La Land" dream sequences</p>
+            </div>
+            
+            <div class="step">
+                <h3>🟢 Green Palette</h3>
+                <p><span class="highlight">Emotions:</span> Nature, sickness, toxicity, eeriness, growth, decay</p>
+                <p><span class="highlight">Use in:</span> Horror, corruption, technology gone wrong, alien worlds</p>
+                <p><span class="highlight">Examples:</span> "The Matrix" digital world, medical/institutional settings</p>
+            </div>
+            
+            <div class="step">
+                <h3>🟠 Orange & Teal</h3>
+                <p><span class="highlight">The modern blockbuster look:</span> Complementary colors create maximum separation</p>
+                <p><span class="highlight">Application:</span> Warm orange skin tones against cool teal shadows/backgrounds</p>
+                <p><span class="highlight">Effect:</span> Subjects pop from background, cinematic depth</p>
+                <p><span class="highlight">Caution:</span> Overused - becoming cliché in action films</p>
+            </div>
+            
+            <div class="step">
+                <h3>⚫ Desaturated/Monochrome</h3>
+                <p><span class="highlight">Emotions:</span> Bleakness, depression, timelessness, reality, grit</p>
+                <p><span class="highlight">Use in:</span> War films, dystopia, serious drama, historical pieces</p>
+                <p><span class="highlight">Examples:</span> "Saving Private Ryan" battle sequences, "Mad Max: Fury Road"</p>
+            </div>
+            
+            <h2>Legendary Cinematographer Techniques</h2>
+            
+            <div class="skill-card">
+                <h3>Roger Deakins Approach</h3>
+                <p><span class="highlight">Philosophy:</span> Simplicity, motivated lighting, serve the story not the shot</p>
+                <p><span class="highlight">Signature:</span> Natural sources pushed to extremes, silhouettes, single source lighting</p>
+                <p><span class="highlight">Key films:</span> "1917" (invisible single-take), "Blade Runner 2049" (color as mood)</p>
+                <p><span class="highlight">Lesson:</span> Less is more - one perfect light beats five mediocre ones</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Emmanuel Lubezki "Chivo" Style</h3>
+                <p><span class="highlight">Philosophy:</span> Naturalism, long takes, immersive camera movement</p>
+                <p><span class="highlight">Signature:</span> Magic hour shooting, flowing steadicam, natural light priority</p>
+                <p><span class="highlight">Key films:</span> "The Revenant" (all natural light), "Birdman" (invisible cuts)</p>
+                <p><span class="highlight">Lesson:</span> Move with purpose - camera should breathe with characters</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Rachel Morrison Innovation</h3>
+                <p><span class="highlight">Philosophy:</span> Authentic representation, lighting all skin tones beautifully</p>
+                <p><span class="highlight">Signature:</span> Textured lighting, cultural authenticity, bold color choices</p>
+                <p><span class="highlight">Key films:</span> "Black Panther" (Afrofuturism), "Mudbound" (period authenticity)</p>
+                <p><span class="highlight">Lesson:</span> Technical mastery serves inclusive, truthful storytelling</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Hoyte van Hoytema Scale</h3>
+                <p><span class="highlight">Philosophy:</span> IMAX format, practical effects, grand scope</p>
+                <p><span class="highlight">Signature:</span> Large format sensors, minimal CGI, real locations</p>
+                <p><span class="highlight">Key films:</span> "Interstellar" (cosmic scale), "Dunkirk" (practical warfare)</p>
+                <p><span class="highlight">Lesson:</span> Format matters - choose camera/lenses for emotional impact</p>
+            </div>
+            
+            <h2>Shot Size Progression</h2>
+            
+            <div class="step">
+                <h3>Building Tension Through Framing</h3>
+                <p><span class="highlight">Wide → Medium → Close-up:</span> Standard coverage, increasing emotional intensity</p>
+                <p><span class="highlight">Close-up → Wide:</span> Revelation - emotion first, context revealed</p>
+                <p><span class="highlight">Stay wide:</span> Maintains emotional distance, observational</p>
+                <p><span class="highlight">Stay close:</span> Sustained intimacy, claustrophobia, intense focus</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎯 Editor's Perspective:</strong> Vary your shot sizes to give editors options. A scene shot all medium becomes monotonous. Mix scales for visual rhythm and pacing.
+            </div>
+            
+            <h2>Symbolism Through Composition</h2>
+            
+            <div class="step">
+                <p><span class="highlight">Centered framing:</span> Symmetry = perfection, control, formality (Wes Anderson, Kubrick)</p>
+                <p><span class="highlight">Off-center subjects:</span> Imbalance, tension, naturalism</p>
+                <p><span class="highlight">Foreground obstruction:</span> Voyeurism, separation, observing from outside</p>
+                <p><span class="highlight">Deep focus:</span> Everything matters, complex relationships, layered meaning</p>
+                <p><span class="highlight">Shallow focus:</span> Isolate subject, simplify, direct attention</p>
+                <p><span class="highlight">Negative space:</span> Loneliness, contemplation, room for thought</p>
+                <p><span class="highlight">Frame within frame:</span> Entrapment, focus, windows to perspective</p>
+            </div>
+        </div>
+        
+        <div id="tools" class="tab-content">
+            <h2>Depth of Field Calculator</h2>
+            
+            <div class="skill-card">
+                <h3>Calculate Your DOF</h3>
+                <label>Sensor Size:</label>
+                <select id="sensor" onchange="calculateDOF()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option value="36">Full Frame (36mm)</option>
+                    <option value="24">Super 35 (24mm)</option>
+                    <option value="17.3">Micro Four Thirds</option>
+                    <option value="6.17">1" Sensor</option>
+                </select>
+                
+                <label>Focal Length (mm):</label>
+                <input type="number" id="focal" value="50" onchange="calculateDOF()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                
+                <label>Aperture (f-stop):</label>
+                <select id="aperture" onchange="calculateDOF()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option value="1.4">f/1.4</option>
+                    <option value="2">f/2</option>
+                    <option value="2.8" selected>f/2.8</option>
+                    <option value="4">f/4</option>
+                    <option value="5.6">f/5.6</option>
+                    <option value="8">f/8</option>
+                    <option value="11">f/11</option>
+                    <option value="16">f/16</option>
+                </select>
+                
+                <label>Subject Distance (feet):</label>
+                <input type="number" id="distance" value="10" onchange="calculateDOF()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                
+                <div id="dofResult" style="background:rgba(199,152,84,0.1); padding:15px; margin-top:15px; border-radius:6px; border-left:4px solid #c79854;">
+                    <p style="margin:5px 0;"><strong>Depth of Field:</strong> <span id="dofValue">--</span></p>
+                    <p style="margin:5px 0;"><strong>Near Focus:</strong> <span id="nearValue">--</span></p>
+                    <p style="margin:5px 0;"><strong>Far Focus:</strong> <span id="farValue">--</span></p>
+                </div>
+            </div>
+            
+            <h2>Golden Hour Calculator</h2>
+            
+            <div class="skill-card">
+                <h3>Sunrise & Sunset Times</h3>
+                <p>Enter your location coordinates or use current location for accurate golden hour times.</p>
+                
+                <label>Latitude:</label>
+                <input type="number" id="lat" value="14.6760" step="0.0001" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                
+                <label>Longitude:</label>
+                <input type="number" id="lon" value="121.0437" step="0.0001" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                
+                <button onclick="calculateGoldenHour()" style="width:100%; padding:12px; margin:10px 0; background:#c79854; color:#0a0a0a; border:none; border-radius:6px; font-weight:bold; cursor:pointer;">Calculate Golden Hour</button>
+                
+                <div id="goldenResult" style="background:rgba(199,152,84,0.1); padding:15px; margin-top:15px; border-radius:6px; border-left:4px solid #c79854; display:none;">
+                    <p style="margin:5px 0;"><strong>🌅 Morning Golden Hour:</strong> <span id="morningGolden">--</span></p>
+                    <p style="margin:5px 0;"><strong>☀️ Sunrise:</strong> <span id="sunrise">--</span></p>
+                    <p style="margin:5px 0;"><strong>🌇 Evening Golden Hour:</strong> <span id="eveningGolden">--</span></p>
+                    <p style="margin:5px 0;"><strong>🌙 Sunset:</strong> <span id="sunset">--</span></p>
+                </div>
+            </div>
+            
+            <h2>Focal Length Visualizer</h2>
+            
+            <div class="skill-card">
+                <h3>Field of View Comparison</h3>
+                <p>See how different focal lengths frame the same scene</p>
+                
+                <label>Select Focal Length:</label>
+                <select id="focalViz" onchange="visualizeFocal()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option value="14">14mm - Ultra Wide</option>
+                    <option value="24">24mm - Wide</option>
+                    <option value="35">35mm - Wide Normal</option>
+                    <option value="50" selected>50mm - Standard</option>
+                    <option value="85">85mm - Portrait</option>
+                    <option value="135">135mm - Telephoto</option>
+                    <option value="200">200mm - Long Telephoto</option>
+                </select>
+                
+                <div id="focalDisplay" style="background:#0a0a0a; padding:20px; margin:15px 0; border-radius:8px; border:2px solid #c79854; text-align:center; min-height:200px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;">
+                    <div id="fovBox" style="border:3px solid #c79854; transition:all 0.4s ease;"></div>
+                    <p id="fovText" style="position:absolute; top:10px; left:10px; color:#c79854; font-weight:bold;"></p>
+                </div>
+                
+                <p id="focalInfo" style="margin-top:10px; font-size:0.9em;"></p>
+            </div>
+            
+            <h2>Exposure Calculator</h2>
+            
+            <div class="skill-card">
+                <h3>Reciprocal Exposure Settings</h3>
+                <p>Change one setting, see equivalent adjustments to maintain same exposure</p>
+                
+                <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+                    <div>
+                        <label>ISO:</label>
+                        <select id="isoCalc" onchange="calculateExposure()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                            <option value="100">100</option>
+                            <option value="200">200</option>
+                            <option value="400">400</option>
+                            <option value="800" selected>800</option>
+                            <option value="1600">1600</option>
+                            <option value="3200">3200</option>
+                            <option value="6400">6400</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label>Shutter:</label>
+                        <select id="shutterCalc" onchange="calculateExposure()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                            <option value="24">1/24</option>
+                            <option value="48" selected>1/48</option>
+                            <option value="50">1/50</option>
+                            <option value="60">1/60</option>
+                            <option value="96">1/96</option>
+                            <option value="120">1/120</option>
+                            <option value="250">1/250</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <label>Current Aperture:</label>
+                <select id="apertureCalc" onchange="calculateExposure()" style="width:100%; padding:8px; margin:8px 0; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option value="1.4">f/1.4</option>
+                    <option value="2">f/2</option>
+                    <option value="2.8" selected>f/2.8</option>
+                    <option value="4">f/4</option>
+                    <option value="5.6">f/5.6</option>
+                    <option value="8">f/8</option>
+                </select>
+                
+                <div id="exposureResult" style="background:rgba(199,152,84,0.1); padding:15px; margin-top:15px; border-radius:6px; border-left:4px solid #c79854;">
+                    <p style="font-size:0.85em; margin-bottom:10px;">To double your ISO to <strong><span id="newISO">--</span></strong>, you need to:</p>
+                    <p style="margin:5px 0;">• Close aperture to <strong><span id="newAperture">--</span></strong>, OR</p>
+                    <p style="margin:5px 0;">• Increase shutter to <strong><span id="newShutter">--</span></strong></p>
+                </div>
+            </div>
+            
+            <h2>Shot Log Template</h2>
+            
+            <div class="skill-card">
+                <h3>Digital Shot Logger</h3>
+                <p>Track your takes for post-production reference</p>
+                
+                <div style="margin:10px 0;">
+                    <input type="text" id="shotScene" placeholder="Scene #" style="width:48%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <input type="text" id="shotTake" placeholder="Take #" style="width:48%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                </div>
+                
+                <input type="text" id="shotDesc" placeholder="Shot Description" style="width:98%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                
+                <select id="shotLens" style="width:48%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option>Lens</option>
+                    <option>14mm</option>
+                    <option>24mm</option>
+                    <option>35mm</option>
+                    <option>50mm</option>
+                    <option>85mm</option>
+                    <option>135mm</option>
+                </select>
+                
+                <select id="shotQuality" style="width:48%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px;">
+                    <option>Quality</option>
+                    <option>⭐ Usable</option>
+                    <option>⭐⭐ Good</option>
+                    <option>⭐⭐⭐ Great</option>
+                    <option>❌ NG</option>
+                </select>
+                
+                <textarea id="shotNotes" placeholder="Notes (focus issues, performance notes, etc.)" style="width:98%; padding:8px; margin:5px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:4px; min-height:60px;"></textarea>
+                
+                <button onclick="addShot()" style="width:98%; padding:12px; margin:10px 1%; background:#c79854; color:#0a0a0a; border:none; border-radius:6px; font-weight:bold; cursor:pointer;">Add to Log</button>
+                
+                <div id="shotLog" style="max-height:300px; overflow-y:auto; margin-top:15px;"></div>
+                
+                <button onclick="clearLog()" style="width:48%; padding:10px; margin:10px 1%; background:#8b6f47; color:#fff; border:none; border-radius:6px; cursor:pointer;">Clear Log</button>
+                <button onclick="downloadLog()" style="width:48%; padding:10px; margin:10px 1%; background:#16213e; color:#c79854; border:1px solid #c79854; border-radius:6px; cursor:pointer;">Download Log</button>
+            </div>
+            
+            <h2>Frame Rate & Shutter Guide</h2>
+            
+            <div class="skill-card">
+                <h3>Quick Reference Chart</h3>
+                <div style="overflow-x:auto;">
+                    <table style="width:100%; border-collapse:collapse; margin:10px 0;">
+                        <tr style="background:#c79854; color:#0a0a0a;">
+                            <th style="padding:8px; border:1px solid #0a0a0a;">Frame Rate</th>
+                            <th style="padding:8px; border:1px solid #0a0a0a;">Shutter (180°)</th>
+                            <th style="padding:8px; border:1px solid #0a0a0a;">Use Case</th>
+                        </tr>
+                        <tr style="background:rgba(199,152,84,0.1);">
+                            <td style="padding:8px; border:1px solid #c79854;">23.976/24fps</td>
+                            <td style="padding:8px; border:1px solid #c79854;">1/48 or 1/50</td>
+                            <td style="padding:8px; border:1px solid #c79854;">Cinematic standard</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:8px; border:1px solid #c79854;">30fps</td>
+                            <td style="padding:8px; border:1px solid #c79854;">1/60</td>
+                            <td style="padding:8px; border:1px solid #c79854;">Broadcast/TV</td>
+                        </tr>
+                        <tr style="background:rgba(199,152,84,0.1);">
+                            <td style="padding:8px; border:1px solid #c79854;">60fps</td>
+                            <td style="padding:8px; border:1px solid #c79854;">1/120</td>
+                            <td style="padding:8px; border:1px solid #c79854;">2.5x slow motion</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:8px; border:1px solid #c79854;">120fps</td>
+                            <td style="padding:8px; border:1px solid #c79854;">1/240</td>
+                            <td style="padding:8px; border:1px solid #c79854;">5x slow motion</td>
+                        </tr>
+                        <tr style="background:rgba(199,152,84,0.1);">
+                            <td style="padding:8px; border:1px solid #c79854;">240fps</td>
+                            <td style="padding:8px; border:1px solid #c79854;">1/480</td>
+                            <td style="padding:8px; border:1px solid #c79854;">10x slow motion</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+        <div id="advtech" class="tab-content">
+            <h2>Color Science Deep Dive</h2>
+            
+            <div class="skill-card">
+                <h3>Understanding Log Curves</h3>
+                <p><span class="highlight">What is Log?</span> Logarithmic gamma curve that captures maximum dynamic range by compressing highlights and shadows</p>
+                <p><span class="highlight">Why use it?</span> Preserves detail in extreme highlights/shadows for color grading flexibility</p>
+                <p><span class="highlight">Common formats:</span> S-Log3 (Sony), Log-C (ARRI), V-Log (Panasonic), C-Log (Canon)</p>
+                <p><span class="highlight">Monitoring:</span> Apply LUT (Look-Up Table) for viewing - never edit raw log footage without LUT</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Log Workflow Best Practices</h3>
+                <p><span class="highlight">Expose to the right (ETTR):</span> Push exposure higher without clipping - log has more headroom in highlights</p>
+                <p><span class="highlight">Avoid underexposure:</span> Shadow detail suffers in log - protect blacks</p>
+                <p><span class="highlight">Use false color:</span> Essential for proper log exposure - waveform shows extended range</p>
+                <p><span class="highlight">LUT on set:</span> Director/client needs to see intended look, not flat log image</p>
+            </div>
+            
+            <div class="step">
+                <h3>Color Spaces Explained</h3>
+                <p><span class="highlight">Rec.709 (Standard HD):</span> Default for broadcast/web, limited color range, what most screens display</p>
+                <p><span class="highlight">DCI-P3 (Digital Cinema):</span> 25% more colors than 709, theatrical standard, iPhone/iPad displays</p>
+                <p><span class="highlight">Rec.2020 (HDR/UHD):</span> 75% more colors than 709, future-proof, few displays support fully</p>
+                <p><span class="highlight">Capture vs Display:</span> Capture in widest space possible (Rec.2020), deliver in client's target space</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎨 Color Space Truth:</strong> Your camera can capture colors your monitor can't display. Always verify final output on target display type (phone, TV, cinema projector).
+            </div>
+            
+            <h2>Advanced Sensor Technology</h2>
+            
+            <div class="skill-card">
+                <h3>Dual Native ISO Explained</h3>
+                <p><span class="highlight">Concept:</span> Sensor has two optimal ISO settings with minimal noise - usually 800 and 3200</p>
+                <p><span class="highlight">How it works:</span> Sensor circuitry switches gain stages at second native ISO</p>
+                <p><span class="highlight">Practical use:</span> Shoot at 800 for day, switch to 3200 for night - both clean images</p>
+                <p><span class="highlight">Cameras with dual native:</span> ARRI Alexa, Panasonic EVA1/S1H, Canon C70, RED Komodo</p>
+                <p><span class="highlight">Avoid the gap:</span> Don't shoot between native ISOs (e.g., 1600) - noisier than either native</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Global Shutter vs Rolling Shutter</h3>
+                <p><span class="highlight">Rolling Shutter:</span> Sensor reads line-by-line top to bottom - creates "jello" effect with fast motion</p>
+                <p><span class="highlight">Global Shutter:</span> Entire sensor exposed simultaneously - no motion artifacts</p>
+                <p><span class="highlight">Rolling issues:</span> Fast pans show skew, flash sync problems, propeller artifacts</p>
+                <p><span class="highlight">Global advantages:</span> Perfect for fast action, VFX work, flash photography</p>
+                <p><span class="highlight">2026 options:</span> Sony Venice 2 (8.6K global), RED V-Raptor (8K global), specialized cinema cameras</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Pixel Binning vs Oversampling</h3>
+                <p><span class="highlight">Pixel Binning:</span> Combines multiple pixels into one - faster readout, less detail</p>
+                <p><span class="highlight">Oversampling:</span> Downscale from full sensor resolution - better detail, less noise</p>
+                <p><span class="highlight">Line Skipping:</span> Reads every other line - fastest but lowest quality, avoid if possible</p>
+                <p><span class="highlight">Best practice:</span> Oversampled 4K from 6K+ sensor beats native 4K sensor</p>
+            </div>
+            
+            <h2>Codec & Compression Mastery</h2>
+            
+            <div class="step">
+                <h3>ProRes Family</h3>
+                <p><span class="highlight">ProRes 422 Proxy:</span> ~45 Mbps - Offline editing, proxies only</p>
+                <p><span class="highlight">ProRes 422 LT:</span> ~100 Mbps - Lightweight production, good quality/size balance</p>
+                <p><span class="highlight">ProRes 422:</span> ~147 Mbps - Standard broadcast quality, most common</p>
+                <p><span class="highlight">ProRes 422 HQ:</span> ~220 Mbps - High-quality production, heavy grading</p>
+                <p><span class="highlight">ProRes 4444:</span> ~330 Mbps - Alpha channel support, VFX work</p>
+                <p><span class="highlight">ProRes RAW:</span> Variable - Maximum flexibility, requires RAW workflow</p>
+            </div>
+            
+            <div class="step">
+                <h3>H.264 vs H.265 (HEVC)</h3>
+                <p><span class="highlight">H.264:</span> Universal compatibility, higher bitrates needed for quality</p>
+                <p><span class="highlight">H.265:</span> 50% smaller files at same quality, harder to edit (needs powerful computer)</p>
+                <p><span class="highlight">10-bit support:</span> H.265 supports 10-bit color, H.264 mostly 8-bit</p>
+                <p><span class="highlight">When to use H.264:</span> Quick turnaround, web delivery, older edit systems</p>
+                <p><span class="highlight">When to use H.265:</span> Storage constraints, 10-bit color needed, modern workflow</p>
+            </div>
+            
+            <div class="step">
+                <h3>Bit Depth & Chroma Subsampling</h3>
+                <p><span class="highlight">8-bit:</span> 16.7 million colors - adequate for web, shows banding in gradients</p>
+                <p><span class="highlight">10-bit:</span> 1.07 billion colors - professional standard, smooth gradients, grading headroom</p>
+                <p><span class="highlight">12-bit+:</span> 68+ billion colors - cinema/RAW workflows, maximum flexibility</p>
+                <p><span class="highlight">4:4:4:</span> Full color resolution - VFX, green screen, high-end finishing</p>
+                <p><span class="highlight">4:2:2:</span> Half horizontal color res - broadcast standard, very good quality</p>
+                <p><span class="highlight">4:2:0:</span> Quarter color resolution - consumer/web, adequate for most uses</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>📊 Codec Decision Tree:</strong> Maximum quality + grading = ProRes 422 HQ or RAW. Broadcast delivery = ProRes 422. Web/social = H.265 10-bit. Fast turnaround = H.264.
+            </div>
+            
+            <h2>Audio Essentials for DPs</h2>
+            
+            <div class="skill-card">
+                <h3>Timecode Fundamentals</h3>
+                <p><span class="highlight">What is timecode?</span> Unique timestamp for every frame - essential for multi-camera sync</p>
+                <p><span class="highlight">Drop-frame vs Non-drop:</span> Drop-frame (29.97fps) skips numbers to stay accurate, non-drop doesn't</p>
+                <p><span class="highlight">Jam sync:</span> All cameras/recorders locked to same timecode source (Tentacle Sync, Deity, Ambient)</p>
+                <p><span class="highlight">Free-run vs Rec-run:</span> Free-run continues when not recording, rec-run only counts during recording</p>
+                <p><span class="highlight">Best practice:</span> Use free-run timecode-of-day for multi-cam - easy to sync in post</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Working with Sound Department</h3>
+                <p><span class="highlight">Communication:</span> Inform sound mixer of camera movements, frame lines for boom placement</p>
+                <p><span class="highlight">Scratch audio:</span> Record camera audio for reference even with separate sound</p>
+                <p><span class="highlight">Quiet on set:</span> Kill monitors, dim lights, turn off fans during takes</p>
+                <p><span class="highlight">Camera noise:</span> Some cameras have loud fans - consider sound blankets or external recording</p>
+                <p><span class="highlight">Rehearsal coordination:</span> Technical rehearsal includes sound checking levels and boom positioning</p>
+            </div>
+            
+            <h2>DIT (Digital Imaging Technician) Workflow</h2>
+            
+            <div class="step">
+                <h3>On-Set Color Management</h3>
+                <p><span class="highlight">DIT's role:</span> Manage on-set color, create monitoring LUTs, ensure exposure consistency</p>
+                <p><span class="highlight">Show LUT vs Grade LUT:</span> Show LUT for on-set viewing, Grade LUT is starting point for colorist</p>
+                <p><span class="highlight">Primary corrections:</span> DIT makes basic corrections - colorist does final grade in post</p>
+                <p><span class="highlight">CDL (Color Decision List):</span> Lightweight color data (slope, offset, power) travels with footage</p>
+                <p><span class="highlight">Communication:</span> DIT bridges DP and post-production colorist</p>
+            </div>
+            
+            <div class="step">
+                <h3>Data Management & Backup</h3>
+                <p><span class="highlight">3-2-1 Rule:</span> 3 copies of data, 2 different media types, 1 off-site</p>
+                <p><span class="highlight">On-set backup:</span> Card → Primary backup (RAID) → Secondary backup (separate drives)</p>
+                <p><span class="highlight">Verification:</span> Checksum verification (MD5/SHA) ensures data integrity</p>
+                <p><span class="highlight">Media management:</span> Never format cards until backups verified and delivered to post</p>
+                <p><span class="highlight">Cloud backup:</span> For critical projects, upload to cloud during/after shoot day</p>
+            </div>
+            
+            <div class="step">
+                <h3>Metadata & Organization</h3>
+                <p><span class="highlight">Camera reports:</span> Scene, take, lens, ISO, notes - generated by DIT or 2nd AC</p>
+                <p><span class="highlight">Naming conventions:</span> Consistent file naming - ProjectName_SceneNumber_TakeNumber_CameraRoll</p>
+                <p><span class="highlight">Clip metadata:</span> Embed scene/take info directly into files when possible</p>
+                <p><span class="highlight">Shot notes:</span> Technical issues, preferred takes, director notes</p>
+                <p><span class="highlight">Deliverables:</span> Dailies (color-corrected rough edits), LUTs, camera reports, checksums</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💾 Data Loss Prevention:</strong> Most common failure point is human error (formatting wrong card, overwriting data). Systems and checklists prevent disasters. Never format cards on set without DIT verification.
+            </div>
+        </div>
+        
+        <div id="specialized" class="tab-content">
+            <h2>Anamorphic Cinematography</h2>
+            
+            <div class="skill-card">
+                <h3>Anamorphic Lens Characteristics</h3>
+                <p><span class="highlight">Squeeze factor:</span> 2x or 1.33x horizontal compression - de-squeezed in post to widescreen</p>
+                <p><span class="highlight">Aspect ratios:</span> 2x squeeze on 16:9 sensor = 2.39:1 final image</p>
+                <p><span class="highlight">Oval bokeh:</span> Horizontal oval out-of-focus highlights - signature anamorphic look</p>
+                <p><span class="highlight">Horizontal flares:</span> Blue/cyan streak flares when light hits lens - artistic but controllable</p>
+                <p><span class="highlight">Focus breathing:</span> Image appears to "breathe" when focus changes - part of the character</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Anamorphic Workflow</h3>
+                <p><span class="highlight">Monitoring:</span> Camera must de-squeeze image for proper framing - enable in menu</p>
+                <p><span class="highlight">Focusing:</span> Requires precise focus due to shallow depth - hire experienced 1st AC</p>
+                <p><span class="highlight">Close focus:</span> Most anamorphics can't focus closer than 3-4 feet - plan shots accordingly</p>
+                <p><span class="highlight">Lens distortion:</span> "Mumps" effect (face stretching) at edges - keep talent center frame</p>
+                <p><span class="highlight">Post de-squeeze:</span> Editor must apply correct de-squeeze ratio (2x or 1.33x)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Anamorphic Options 2026</h3>
+                <p><span class="highlight">High-end:</span> ARRI Master Anamorphics, Panavision C/G/T series ($100k+ sets)</p>
+                <p><span class="highlight">Mid-range:</span> Atlas Orion, Cooke Anamorphic/i ($40-80k sets)</p>
+                <p><span class="highlight">Budget:</span> Sirui Saturn, VAZEN, SLR Magic Anamorphot ($2-10k sets)</p>
+                <p><span class="highlight">Adapters:</span> Anamorphic adapters on spherical lenses - affordable but compromises quality</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎬 Anamorphic Truth:</strong> Not every project needs anamorphic. It's a creative choice with practical limitations. Many "cinematic" looks can be achieved with spherical lenses cropped to 2.39:1.
+            </div>
+            
+            <h2>Large Format Cinematography</h2>
+            
+            <div class="skill-card">
+                <h3>Large Format Advantages</h3>
+                <p><span class="highlight">Sensor size:</span> Larger than Super 35 - Full Frame (36x24mm), IMAX (up to 65mm equiv)</p>
+                <p><span class="highlight">Shallow DOF:</span> Easier to achieve cinematic bokeh and subject isolation</p>
+                <p><span class="highlight">Low-light:</span> Larger photosites = better sensitivity and less noise</p>
+                <p><span class="highlight">Lens character:</span> Wider lenses maintain perspective - 50mm feels like 50mm</p>
+                <p><span class="highlight">Immersive quality:</span> Enhanced three-dimensionality and "you are there" feeling</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Large Format Challenges</h3>
+                <p><span class="highlight">Depth of field control:</span> Extremely shallow DOF requires precise focus pulling</p>
+                <p><span class="highlight">Lens cost:</span> Covering large sensors requires expensive glass</p>
+                <p><span class="highlight">Focus breathing:</span> More noticeable with large format - choose lenses carefully</p>
+                <p><span class="highlight">Sensor coverage:</span> Not all lenses cover full sensor - vignetting or crop modes needed</p>
+                <p><span class="highlight">Data rates:</span> Larger sensors = bigger files - storage and processing demands increase</p>
+            </div>
+            
+            <div class="step">
+                <h3>IMAX Cinematography</h3>
+                <p><span class="highlight">IMAX film:</span> 65mm/70mm negative - highest resolution analog format (18K+ equivalent)</p>
+                <p><span class="highlight">IMAX Digital:</span> Certified cameras (ARRI Alexa 65, Sony Venice) shot in IMAX aspect ratio</p>
+                <p><span class="highlight">Aspect ratio shifts:</span> Mixed formats - 2.39:1 for drama, expand to 1.43:1 for IMAX action sequences</p>
+                <p><span class="highlight">Technical requirements:</span> Specialized cameras, rigging, experienced crew, significant budget</p>
+                <p><span class="highlight">Notable IMAX DPs:</span> Hoyte van Hoytema (Nolan films), Roger Deakins, Dan Mindel</p>
+            </div>
+            
+            <h2>360° & VR Cinematography</h2>
+            
+            <div class="skill-card">
+                <h3>Spherical Camera Systems</h3>
+                <p><span class="highlight">Consumer:</span> Insta360, GoPro MAX - 5.7K, good for proofs and tests</p>
+                <p><span class="highlight">Professional:</span> Kandao Obsidian, Z CAM K1 Pro - 8K-12K per lens, stitching required</p>
+                <p><span class="highlight">High-end:</span> RED Manifold (6 x RED cameras), custom rigs - cinematic quality VR</p>
+                <p><span class="highlight">Monoscopic vs Stereoscopic:</span> Mono = single perspective, Stereo = 3D depth (two eyes)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>VR Production Challenges</h3>
+                <p><span class="highlight">No crew in frame:</span> Camera sees everything - hide crew, use remote operation</p>
+                <p><span class="highlight">Stitching seams:</span> Must align multiple cameras perfectly - precision rigging essential</p>
+                <p><span class="highlight">Parallax issues:</span> Close objects show stitching errors - keep subjects 6+ feet away</p>
+                <p><span class="highlight">Lighting:</span> Light entire sphere - 360° of scene must be lit consistently</p>
+                <p><span class="highlight">Viewer direction:</span> Can't control where viewer looks - guide with sound, light, movement</p>
+            </div>
+            
+            <div class="step">
+                <h3>Immersive Storytelling Techniques</h3>
+                <p><span class="highlight">Stationary camera:</span> Movement induces VR sickness - minimize camera moves</p>
+                <p><span class="highlight">Natural POV:</span> Place camera at seated eye level (4-5 feet) for comfortable viewing</p>
+                <p><span class="highlight">Action around viewer:</span> Stage action in 180-270° - don't force viewer to spin constantly</p>
+                <p><span class="highlight">Audio spatialization:</span> Spatial audio guides attention - critical for VR</p>
+                <p><span class="highlight">Comfort zones:</span> Keep key action in front 90° where most viewers will look</p>
+            </div>
+            
+            <h2>Time-lapse & Hyperlapse</h2>
+            
+            <div class="skill-card">
+                <h3>Time-lapse Fundamentals</h3>
+                <p><span class="highlight">Interval shooting:</span> Capture frame every X seconds/minutes - play back at 24fps for time compression</p>
+                <p><span class="highlight">Calculation:</span> 24fps x 10 seconds = 240 frames. At 5-second intervals = 20 minutes of shooting</p>
+                <p><span class="highlight">Motion blur:</span> Use ND filters to allow longer exposures (1-2 seconds) for smooth motion blur</p>
+                <p><span class="highlight">Flickering prevention:</span> Shoot manual exposure, manual white balance, manual focus</p>
+                <p><span class="highlight">Intervalometer:</span> Built into camera or external trigger (CamRanger, Promote Control)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Day-to-Night (Holy Grail) Time-lapse</h3>
+                <p><span class="highlight">Challenge:</span> Exposure changes dramatically from day to sunset to night</p>
+                <p><span class="highlight">Ramping:</span> Gradually adjust exposure (aperture/ISO/shutter) as light changes</p>
+                <p><span class="highlight">Tools:</span> LRTimelapse (software), advanced intervalometers with auto-ramping</p>
+                <p><span class="highlight">Technique:</span> Shoot in aperture priority or use LRT's auto-holy-grail feature</p>
+                <p><span class="highlight">Post-deflicker:</span> Even with ramping, use deflicker plugins (LRTimelapse, GBDeflicker)</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Hyperlapse Techniques</h3>
+                <p><span class="highlight">What is hyperlapse?</span> Time-lapse with camera movement - creates dynamic motion through space and time</p>
+                <p><span class="highlight">Manual hyperlapse:</span> Move camera fixed distance between frames (measuring tape, marks)</p>
+                <p><span class="highlight">Motion control:</span> Automated rails/sliders for precise repeatable movement</p>
+                <p><span class="highlight">Stabilization:</span> Post-stabilization essential - track high-contrast point throughout sequence</p>
+                <p><span class="highlight">Interval distance:</span> Shorter intervals = smoother, longer = more dramatic jumps</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⏱️ Time-lapse Pro Tip:</strong> Shoot RAW stills instead of video for maximum flexibility. You'll have full latitude to correct exposure, white balance, and deflicker in post.
+            </div>
+            
+            <h2>Miniature & Macro Cinematography</h2>
+            
+            <div class="skill-card">
+                <h3>Miniature Photography Principles</h3>
+                <p><span class="highlight">Scale illusion:</span> Deep depth of field, fast movement, and forced perspective sell the scale</p>
+                <p><span class="highlight">Lens choice:</span> Wide lenses close to miniature maintain perspective - avoid telephoto compression</p>
+                <p><span class="highlight">Aperture:</span> f/16-f/32 for deep focus - everything in focus maintains realism</p>
+                <p><span class="highlight">Frame rate:</span> Overcrank (48-96fps) to slow down physics - water, explosions, movement</p>
+                <p><span class="highlight">Lighting:</span> Hard light simulates sunlight at scale - soft light can break illusion</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Macro Cinematography</h3>
+                <p><span class="highlight">Macro lenses:</span> 1:1 magnification or greater - 100mm, 180mm macro primes</p>
+                <p><span class="highlight">Extension tubes:</span> Add distance between lens and sensor - increases magnification</p>
+                <p><span class="highlight">Close-up filters:</span> Screw-on diopters - budget macro option</p>
+                <p><span class="highlight">Probe lenses:</span> Laowa 24mm Probe - 2:1 macro with extreme DOF, can shoot through/into objects</p>
+                <p><span class="highlight">Depth of field:</span> Razor-thin at macro distances - f/16+ still gives millimeters of focus</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Focus Stacking for Macro</h3>
+                <p><span class="highlight">Concept:</span> Shoot multiple frames at different focus distances, composite in post</p>
+                <p><span class="highlight">Execution:</span> Lock camera on sturdy tripod, adjust focus incrementally, shoot 20-100 frames</p>
+                <p><span class="highlight">Software:</span> Helicon Focus, Photoshop, Zerene Stacker - auto-align and blend sharp areas</p>
+                <p><span class="highlight">Motion control:</span> Automated focus rails for precise incremental adjustments</p>
+                <p><span class="highlight">Video application:</span> Limited - works for static subjects, not practical for moving subjects</p>
+            </div>
+            
+            <div class="step">
+                <h3>Lighting for Macro</h3>
+                <p><span class="highlight">Ring lights:</span> Even illumination around lens - eliminates shadows for technical/medical</p>
+                <p><span class="highlight">Fiber optic:</span> Precise directional light - can position millimeters from subject</p>
+                <p><span class="highlight">Diffusion critical:</span> Small subjects need soft light - diffusion panels very close</p>
+                <p><span class="highlight">Reflectors:</span> Tiny bounce cards (white paper, foil) fill shadows at macro scale</p>
+                <p><span class="highlight">Backlighting:</span> Translucent subjects (insects, plants) glow beautifully when backlit</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🔬 Macro Challenge:</strong> At 1:1 magnification and f/16, depth of field might be 2-3mm total. Every tiny camera movement shows. Invest in rock-solid support and fine focus controls.
+            </div>
+        </div>
+        
+        <div id="career" class="tab-content">
+            <h2>Building Your Career Path</h2>
+            
+            <div class="step">
+                <h3>The Traditional Ladder</h3>
+                <p><span class="highlight">1. Production Assistant (PA):</span> Learn set etiquette, build connections, observe departments</p>
+                <p><span class="highlight">2. Camera PA/Loader:</span> Handle media, keep camera reports, assist camera team</p>
+                <p><span class="highlight">3. 2nd AC (Assistant Camera):</span> Manage camera prep, slate shots, keep paperwork</p>
+                <p><span class="highlight">4. 1st AC (Focus Puller):</span> Pull focus, maintain camera, build/break down rigs</p>
+                <p><span class="highlight">5. Camera Operator:</span> Frame and execute shots under DP direction</p>
+                <p><span class="highlight">6. DP/Cinematographer:</span> Lead camera/lighting departments, create visual strategy</p>
+            </div>
+            
+            <div class="step">
+                <h3>Alternative Paths (2026)</h3>
+                <p><span class="highlight">Owner/Operator:</span> Own your gear, shoot + operate, common in commercial/corporate work</p>
+                <p><span class="highlight">Content Creator Path:</span> Build YouTube/social following, monetize skills, transition to hired work</p>
+                <p><span class="highlight">Hybrid Filmmaker:</span> Director/DP combo, especially in documentary and indie narrative</p>
+                <p><span class="highlight">Specialty DP:</span> Focus on niche (aerial, underwater, automotive, music videos)</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💼 Reality Check:</strong> Most cinematographers take 5-10 years to establish themselves. There's no shortcut to experience, but building a strong reel and network can accelerate the journey.
+            </div>
+            
+            <h2>Building Your Reel</h2>
+            
+            <div class="skill-card">
+                <h3>What to Include</h3>
+                <p><span class="highlight">Length:</span> 60-90 seconds maximum - attention spans are short</p>
+                <p><span class="highlight">First 10 seconds:</span> Your absolute best work - hook them immediately</p>
+                <p><span class="highlight">Variety:</span> Show range - different genres, lighting styles, camera movements</p>
+                <p><span class="highlight">Quality over quantity:</span> 5 stunning shots beats 20 mediocre ones</p>
+                <p><span class="highlight">Recent work only:</span> Nothing older than 2 years unless it's exceptional</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>What to Avoid</h3>
+                <p><span class="highlight">❌ Generic transitions:</span> No whoosh sounds or overused effects</p>
+                <p><span class="highlight">❌ Test footage:</span> Only include actual productions with talent/story</p>
+                <p><span class="highlight">❌ Amateur work:</span> Don't include student films unless they're award-winning quality</p>
+                <p><span class="highlight">❌ Long clips:</span> 2-4 seconds per shot - keep it moving</p>
+                <p><span class="highlight">❌ Over-explaining:</span> Let visuals speak - minimal text/credits</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Reel Structure</h3>
+                <p><span class="highlight">Opening:</span> Logo/name (2 seconds max)</p>
+                <p><span class="highlight">Hook:</span> Best 3-5 shots rapid fire (10 seconds)</p>
+                <p><span class="highlight">Body:</span> Varied work showing range (40-60 seconds)</p>
+                <p><span class="highlight">Closer:</span> Strong final shot + contact info (5 seconds)</p>
+                <p><span class="highlight">Music:</span> Cinematic, builds energy, no lyrics to distract</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🎯 Pro Tip:</strong> Create multiple versions - a general reel, plus targeted reels for commercials, narrative, documentary, etc. Tailor to the job you're applying for.
+            </div>
+            
+            <h2>Industry Day Rates (2026 US Markets)</h2>
+            
+            <div class="skill-card">
+                <h3>📍 Major Markets (LA, NY, Atlanta)</h3>
+                <p><span class="highlight">Camera PA:</span> $200-250/day</p>
+                <p><span class="highlight">2nd AC:</span> $350-500/day</p>
+                <p><span class="highlight">1st AC:</span> $500-750/day</p>
+                <p><span class="highlight">Camera Operator:</span> $600-900/day</p>
+                <p><span class="highlight">DP (Low Budget/Indie):</span> $500-1,200/day</p>
+                <p><span class="highlight">DP (Commercial):</span> $1,500-3,000/day</p>
+                <p><span class="highlight">DP (High-End/Union):</span> $3,500-7,500/day</p>
+                <p><span class="highlight">DP (Features/Series):</span> Weekly rates $10k-50k+</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>📍 Secondary Markets (Austin, Portland, Miami)</h3>
+                <p><span class="highlight">Camera PA:</span> $150-200/day</p>
+                <p><span class="highlight">2nd AC:</span> $250-400/day</p>
+                <p><span class="highlight">1st AC:</span> $400-600/day</p>
+                <p><span class="highlight">Camera Operator:</span> $450-700/day</p>
+                <p><span class="highlight">DP (Low Budget):</span> $400-800/day</p>
+                <p><span class="highlight">DP (Commercial):</span> $1,000-2,000/day</p>
+                <p><span class="highlight">DP (High-End):</span> $2,000-4,000/day</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>💰 Additional Compensation</h3>
+                <p><span class="highlight">Kit fee:</span> 10-25% of day rate if using your camera</p>
+                <p><span class="highlight">Overtime:</span> Time-and-a-half after 10-12 hours (union jobs)</p>
+                <p><span class="highlight">Travel day:</span> Half to full rate for travel days</p>
+                <p><span class="highlight">Prep/wrap:</span> Negotiate prep and wrap days (usually 50-100% of shoot rate)</p>
+                <p><span class="highlight">Licensing:</span> For commercials, negotiate usage rights separately</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⚠️ Rate Notes:</strong> These are general ranges. Union jobs (IATSE) have minimums. Corporate/wedding rates vary widely. Always research local markets and don't undervalue your work.
+            </div>
+            
+            <h2>Networking Strategies</h2>
+            
+            <div class="step">
+                <h3>Building Real Connections</h3>
+                <p><span class="highlight">Be genuinely helpful:</span> Offer assistance without expecting immediate returns</p>
+                <p><span class="highlight">Show up early, stay late:</span> The best networking happens on set before/after official hours</p>
+                <p><span class="highlight">Remember names:</span> Use people's names in conversation, remember details about them</p>
+                <p><span class="highlight">Follow up:</span> Send a brief thank-you message after working together</p>
+                <p><span class="highlight">Stay in touch:</span> Occasional check-ins, share relevant opportunities</p>
+            </div>
+            
+            <div class="step">
+                <h3>Industry Events & Communities</h3>
+                <p><span class="highlight">Film festivals:</span> Sundance, SXSW, Tribeca - attend screenings, parties, panels</p>
+                <p><span class="highlight">Industry meetups:</span> Local filmmaker groups, ASC (American Society of Cinematographers) events</p>
+                <p><span class="highlight">Online communities:</span> Reddit filmmakers, Discord servers, Facebook groups</p>
+                <p><span class="highlight">Workshops/seminars:</span> Learn and meet peers simultaneously</p>
+                <p><span class="highlight">Volunteer on sets:</span> Free work builds experience and connections</p>
+            </div>
+            
+            <div class="step">
+                <h3>Social Media Presence</h3>
+                <p><span class="highlight">Instagram:</span> Behind-the-scenes, gear posts, finished work - visual platform for visual artists</p>
+                <p><span class="highlight">LinkedIn:</span> Professional connections, job postings, industry articles</p>
+                <p><span class="highlight">Vimeo:</span> Host your reel and portfolio work professionally</p>
+                <p><span class="highlight">YouTube:</span> Tutorials, breakdowns, BTS content builds authority</p>
+                <p><span class="highlight">Personal website:</span> Central hub for all your work - essential for serious inquiries</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>🤝 Golden Rule:</strong> Network with peers, not just up. Today's PA is tomorrow's producer. Build genuine friendships, not transactional relationships.
+            </div>
+            
+            <h2>Gear: Rent vs Buy Guide</h2>
+            
+            <div class="skill-card">
+                <h3>What to Buy First</h3>
+                <p><span class="highlight">1. Support system:</span> Quality tripod, monopod, or gimbal - used on every shoot</p>
+                <p><span class="highlight">2. Lighting basics:</span> LED panels, reflectors, C-stands - versatile and essential</p>
+                <p><span class="highlight">3. Camera body:</span> Only if you'll use it consistently - depreciation is real</p>
+                <p><span class="highlight">4. Monitoring:</span> Good external monitor, calibration tools</p>
+                <p><span class="highlight">5. Accessories:</span> Batteries, cards, cables, lens cleaning kit</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>What to Rent</h3>
+                <p><span class="highlight">Cinema cameras:</span> Expensive, depreciate fast, technology changes quickly</p>
+                <p><span class="highlight">Premium lenses:</span> Cost tens of thousands, require maintenance</p>
+                <p><span class="highlight">Specialty gear:</span> Drones, underwater housings, motion control - infrequent use</p>
+                <p><span class="highlight">Large lighting:</span> HMI units, big LED arrays - expensive to buy and store</p>
+                <p><span class="highlight">Grip equipment:</span> Dollies, cranes, jib arms - bulky and occasional use</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Building a Kit Budget</h3>
+                <p><span class="highlight">Starter kit ($5k-10k):</span> Mirrorless camera, 2-3 primes, tripod, basic LED lights</p>
+                <p><span class="highlight">Professional kit ($20k-40k):</span> Cinema camera, lens set, gimbal, quality lighting package</p>
+                <p><span class="highlight">Owner/operator ($50k-100k+):</span> High-end camera, cine lenses, comprehensive support/lighting</p>
+                <p><span class="highlight">Monthly rental budget:</span> $500-2,000 for specialty items as needed</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💡 Smart Strategy:</strong> Buy items that hold value or pay for themselves in 5-10 rentals. Rent the rest. Your first $10k should go to support/lighting before expensive cameras.
+            </div>
+            
+            <h2>Insurance & Contracts</h2>
+            
+            <div class="step">
+                <h3>Insurance Types</h3>
+                <p><span class="highlight">General Liability:</span> Protects against property damage, injuries on set ($1-2M coverage typical)</p>
+                <p><span class="highlight">Equipment Insurance:</span> Covers your gear against theft, damage, loss (usually 1-2% of gear value annually)</p>
+                <p><span class="highlight">E&O (Errors & Omissions):</span> Professional liability - mistakes, copyright issues (required for broadcast work)</p>
+                <p><span class="highlight">Workers Comp:</span> Required if you hire employees/crew in most states</p>
+                <p><span class="highlight">Auto Insurance:</span> Commercial policy if using vehicle for production work</p>
+            </div>
+            
+            <div class="step">
+                <h3>Essential Contract Elements</h3>
+                <p><span class="highlight">Scope of work:</span> Exactly what you're delivering - shot list, hours, deliverables</p>
+                <p><span class="highlight">Payment terms:</span> 50% deposit, final payment on delivery - or net 30 for established clients</p>
+                <p><span class="highlight">Usage rights:</span> How client can use footage - web only, broadcast, unlimited, duration</p>
+                <p><span class="highlight">Cancellation policy:</span> 48-72 hour notice, deposit non-refundable</p>
+                <p><span class="highlight">Weather/force majeure:</span> What happens if shoot is impossible</p>
+                <p><span class="highlight">Ownership:</span> Who owns raw footage vs final delivery</p>
+                <p><span class="highlight">Kill fee:</span> Partial payment if project is cancelled after prep</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Red Flags to Watch For</h3>
+                <p><span class="highlight">❌ "Work for exposure":</span> Unless it's a passion project, get paid</p>
+                <p><span class="highlight">❌ No written contract:</span> Always get agreements in writing</p>
+                <p><span class="highlight">❌ Payment "when it's funded":</span> Don't work on spec unless you're invested</p>
+                <p><span class="highlight">❌ Unlimited revisions:</span> Cap revisions at 2-3 rounds</p>
+                <p><span class="highlight">❌ All rights forever:</span> License usage, don't transfer copyright unnecessarily</p>
+                <p><span class="highlight">❌ Rushed timeline:</span> "Need it tomorrow" often means disorganized client</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>⚖️ Legal Protection:</strong> Have a lawyer review your standard contract template. It's $500-1000 well spent. Use digital signature services like DocuSign or HelloSign for professionalism.
+            </div>
+            
+            <h2>Finding Work</h2>
+            
+            <div class="step">
+                <h3>Job Boards & Platforms</h3>
+                <p><span class="highlight">Mandy.com:</span> Industry standard for crew calls, especially narrative work</p>
+                <p><span class="highlight">ProductionHub:</span> Wide variety, good for owner/operators</p>
+                <p><span class="highlight">Staff Me Up:</span> Union and non-union crew jobs</p>
+                <p><span class="highlight">Facebook Groups:</span> Local filmmaking groups often post crew calls</p>
+                <p><span class="highlight">LinkedIn:</span> Corporate/commercial work, direct client connections</p>
+                <p><span class="highlight">Upwork/Fiverr:</span> Lower-budget work, but can build portfolio early on</p>
+            </div>
+            
+            <div class="step">
+                <h3>Direct Client Outreach</h3>
+                <p><span class="highlight">Identify targets:</span> Research production companies, ad agencies, corporate marketing teams</p>
+                <p><span class="highlight">Personalize outreach:</span> Comment on their recent work, show you understand their brand</p>
+                <p><span class="highlight">Share relevant work:</span> Send portfolio pieces similar to what they produce</p>
+                <p><span class="highlight">Offer value first:</span> "I noticed you haven't posted video lately - here's how video could help..."</p>
+                <p><span class="highlight">Follow up strategically:</span> Check in every 2-3 months, share new work</p>
+            </div>
+            
+            <div class="step">
+                <h3>Building Repeat Clients</h3>
+                <p><span class="highlight">Over-deliver:</span> Exceed expectations on timeline, quality, professionalism</p>
+                <p><span class="highlight">Easy to work with:</span> Responsive communication, solution-oriented, positive attitude</p>
+                <p><span class="highlight">Proactive ideas:</span> Suggest creative improvements, show you care about their success</p>
+                <p><span class="highlight">Stay top of mind:</span> Share industry articles, congratulate their wins</p>
+                <p><span class="highlight">Ask for referrals:</span> After successful projects, request introductions</p>
+            </div>
+            
+            <h2>Business Structure</h2>
+            
+            <div class="skill-card">
+                <h3>Sole Proprietor vs LLC</h3>
+                <p><span class="highlight">Sole Proprietor:</span> Simplest, but personal assets at risk. Good for starting out.</p>
+                <p><span class="highlight">LLC (Limited Liability Company):</span> Protects personal assets, more professional. Form when earning $30k+/year.</p>
+                <p><span class="highlight">S-Corp:</span> Tax advantages at higher income ($70k+). Requires payroll, more complex.</p>
+                <p><span class="highlight">Costs:</span> LLC formation $100-500, annual fees vary by state, accountant $500-2000/year</p>
+            </div>
+            
+            <div class="skill-card">
+                <h3>Tax Deductions for Cinematographers</h3>
+                <p><span class="highlight">Equipment:</span> Cameras, lenses, lights, tripods, monitors</p>
+                <p><span class="highlight">Software:</span> Editing programs, color grading, project management</p>
+                <p><span class="highlight">Home office:</span> Percentage of rent/mortgage if you have dedicated workspace</p>
+                <p><span class="highlight">Vehicle:</span> Mileage or actual expenses for business use</p>
+                <p><span class="highlight">Education:</span> Workshops, courses, books, subscriptions (MasterClass, LinkedIn Learning)</p>
+                <p><span class="highlight">Travel:</span> Flights, hotels, meals for business shoots</p>
+                <p><span class="highlight">Website/marketing:</span> Domain, hosting, portfolio site, advertising</p>
+            </div>
+            
+            <div class="tip-box">
+                <strong>💼 Business Advice:</strong> Hire an accountant who specializes in freelancers/creatives. They'll save you more in taxes than they cost. Track every expense with apps like QuickBooks or Wave.
+            </div>
+            
+            <h2>Work-Life Balance</h2>
+            
+            <div class="step">
+                <p><span class="highlight">Set boundaries:</span> 12-14 hour days are common, but not every day. Protect your health.</p>
+                <p><span class="highlight">Schedule downtime:</span> Block off recovery time after intense shoots</p>
+                <p><span class="highlight">Diversify income:</span> Don't rely on one client or project type</p>
+                <p><span class="highlight">Build savings:</span> 3-6 months expenses for dry periods between gigs</p>
+                <p><span class="highlight">Say no strategically:</span> Turning down bad fits protects your reputation and sanity</p>
+                <p><span class="highlight">Invest in yourself:</span> Physical health, mental health, continued education</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2026 Cinematographer Guide | Your Visual Storytelling Companion</p>
+        </footer>
+    </div>
+    
+    <script>
+        function showTab(tabName) {
+            const tabs = document.querySelectorAll('.tab-content');
+            const btns = document.querySelectorAll('.tab-btn');
+            
+            tabs.forEach(tab => tab.classList.remove('active'));
+            btns.forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+        
+        // Depth of Field Calculator
+        function calculateDOF() {
+            const sensor = parseFloat(document.getElementById('sensor').value);
+            const focal = parseFloat(document.getElementById('focal').value);
+            const aperture = parseFloat(document.getElementById('aperture').value);
+            const distance = parseFloat(document.getElementById('distance').value) * 304.8; // feet to mm
+            
+            const coc = sensor / 1500; // Circle of confusion
+            const hyperfocal = (focal * focal) / (aperture * coc) + focal;
+            
+            const nearFocus = (distance * (hyperfocal - focal)) / (hyperfocal + distance - 2 * focal);
+            const farFocus = (distance * (hyperfocal - focal)) / (hyperfocal - distance);
+            
+            const dof = farFocus - nearFocus;
+            
+            document.getElementById('dofValue').textContent = (dof / 304.8).toFixed(2) + ' feet';
+            document.getElementById('nearValue').textContent = (nearFocus / 304.8).toFixed(2) + ' feet';
+            document.getElementById('farValue').textContent = farFocus > 100000 ? 'Infinity' : (farFocus / 304.8).toFixed(2) + ' feet';
+        }
+        
+        // Initialize DOF calculator
+        calculateDOF();
+        
+        // Golden Hour Calculator
+        function calculateGoldenHour() {
+            const lat = parseFloat(document.getElementById('lat').value);
+            const lon = parseFloat(document.getElementById('lon').value);
+            
+            // Simplified calculation (real implementation would use SunCalc library)
+            const now = new Date();
+            const sunriseHour = 6 + (lat / 15); // Rough approximation
+            const sunsetHour = 18 - (lat / 15);
+            
+            const sunrise = new Date(now.setHours(Math.floor(sunriseHour), (sunriseHour % 1) * 60));
+            const sunset = new Date(now.setHours(Math.floor(sunsetHour), (sunsetHour % 1) * 60));
+            
+            const morningGolden = new Date(sunrise.getTime() - 60 * 60 * 1000);
+            const eveningGolden = new Date(sunset.getTime() - 60 * 60 * 1000);
+            
+            document.getElementById('morningGolden').textContent = morningGolden.toLocaleTimeString('en-US', {hour: '2-digit', minute: '2-digit'});
+            document.getElementById('sunrise').textContent = sunrise.toLocaleTimeString('en-US', {hour: '2-digit', minute: '2-digit'});
+            document.getElementById('eveningGolden').textContent = eveningGolden.toLocaleTimeString('en-US', {hour: '2-digit', minute: '2-digit'});
+            document.getElementById('sunset').textContent = sunset.toLocaleTimeString('en-US', {hour: '2-digit', minute: '2-digit'});
+            
+            document.getElementById('goldenResult').style.display = 'block';
+        }
+        
+        // Focal Length Visualizer
+        function visualizeFocal() {
+            const focal = parseInt(document.getElementById('focalViz').value);
+            const fovBox = document.getElementById('fovBox');
+            const fovText = document.getElementById('fovText');
+            const focalInfo = document.getElementById('focalInfo');
+            
+            // Calculate box size based on focal length (wider = larger box)
+            const baseSize = 300;
+            const scale = 50 / focal; // 50mm as baseline
+            const width = baseSize * scale;
+            const height = (baseSize * scale) * 0.5625; // 16:9 ratio
+            
+            fovBox.style.width = Math.min(width, 280) + 'px';
+            fovBox.style.height = Math.min(height, 160) + 'px';
+            
+            fovText.textContent = focal + 'mm FOV';
+            
+            const descriptions = {
+                14: 'Ultra wide - Dramatic perspective, captures vast scenes',
+                24: 'Wide - Environmental storytelling, immersive feel',
+                35: 'Wide normal - Natural, versatile perspective',
+                50: 'Standard - Mimics human vision, neutral framing',
+                85: 'Portrait - Flattering compression, beautiful bokeh',
+                135: 'Telephoto - Strong compression, subject isolation',
+                200: 'Long telephoto - Extreme compression, voyeuristic feel'
+            };
+            
+            focalInfo.textContent = descriptions[focal];
+        }
+        
+        // Initialize focal visualizer
+        visualizeFocal();
+        
+        // Exposure Calculator
+        function calculateExposure() {
+            const iso = parseInt(document.getElementById('isoCalc').value);
+            const shutter = parseInt(document.getElementById('shutterCalc').value);
+            const aperture = parseFloat(document.getElementById('apertureCalc').value);
+            
+            const newISO = iso * 2;
+            const newAperture = (aperture * Math.sqrt(2)).toFixed(1);
+            const newShutter = shutter * 2;
+            
+            document.getElementById('newISO').textContent = newISO;
+            document.getElementById('newAperture').textContent = 'f/' + newAperture;
+            document.getElementById('newShutter').textContent = '1/' + newShutter;
+        }
+        
+        // Initialize exposure calculator
+        calculateExposure();
+        
+        // Shot Logger
+        let shotData = [];
+        
+        function addShot() {
+            const scene = document.getElementById('shotScene').value;
+            const take = document.getElementById('shotTake').value;
+            const desc = document.getElementById('shotDesc').value;
+            const lens = document.getElementById('shotLens').value;
+            const quality = document.getElementById('shotQuality').value;
+            const notes = document.getElementById('shotNotes').value;
+            
+            if (!scene || !take) {
+                alert('Please enter Scene # and Take #');
+                return;
+            }
+            
+            const shot = {
+                scene,
+                take,
+                desc,
+                lens,
+                quality,
+                notes,
+                time: new Date().toLocaleTimeString()
+            };
+            
+            shotData.push(shot);
+            updateShotLog();
+            
+            // Clear form
+            document.getElementById('shotScene').value = '';
+            document.getElementById('shotTake').value = '';
+            document.getElementById('shotDesc').value = '';
+            document.getElementById('shotLens').selectedIndex = 0;
+            document.getElementById('shotQuality').selectedIndex = 0;
+            document.getElementById('shotNotes').value = '';
+        }
+        
+        function updateShotLog() {
+            const logDiv = document.getElementById('shotLog');
+            logDiv.innerHTML = '';
+            
+            shotData.reverse().forEach((shot, index) => {
+                const shotCard = document.createElement('div');
+                shotCard.style.cssText = 'background:rgba(199,152,84,0.1); padding:10px; margin:8px 0; border-radius:6px; border-left:3px solid #c79854;';
+                shotCard.innerHTML = `
+                    <p style="margin:3px 0;"><strong>Scene ${shot.scene} - Take ${shot.take}</strong> | ${shot.time}</p>
+                    <p style="margin:3px 0; font-size:0.85em;">${shot.desc}</p>
+                    <p style="margin:3px 0; font-size:0.85em;">${shot.lens} | ${shot.quality}</p>
+                    ${shot.notes ? '<p style="margin:3px 0; font-size:0.85em; color:#8b6f47;">Notes: ' + shot.notes + '</p>' : ''}
+                `;
+                logDiv.appendChild(shotCard);
+            });
+            
+            shotData.reverse();
+        }
+        
+        function clearLog() {
+            if (confirm('Clear all shot logs?')) {
+                shotData = [];
+                updateShotLog();
+            }
+        }
+        
+        function downloadLog() {
+            if (shotData.length === 0) {
+                alert('No shots to download');
+                return;
+            }
+            
+            let csv = 'Scene,Take,Description,Lens,Quality,Notes,Time\n';
+            shotData.forEach(shot => {
+                csv += `${shot.scene},${shot.take},"${shot.desc}",${shot.lens},${shot.quality},"${shot.notes}",${shot.time}\n`;
+            });
+            
+            const blob = new Blob([csv], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'shot_log_' + new Date().toISOString().split('T')[0] + '.csv';
+            a.click();
+        }
+    </script>
+</body>
+</html>
